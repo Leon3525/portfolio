@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Module 2 Court Lines and Scoring Zones interactive simulator diagram">
+  <!-- Outer Hardwood Floor (3-Point Territory) -->
+  <rect x="0" y="0" width="800" height="450" fill="#fef3c7" />
+  <rect x="36" y="26" width="728" height="398" fill="#fef3c7" stroke="#111111" stroke-width="2.5" />
+
+  <!-- 2-Point Mid-Range Zone -->
+  <path d="M 110 26 L 110 155 A 290 215 0 0 0 690 155 L 690 26" fill="#fffbeb" stroke="#111111" stroke-width="2.5" />
+
+  <!-- The Paint / Key (2-Point Close Range) -->
+  <rect x="296" y="26" width="208" height="202" fill="#fef3c7" stroke="#2563eb" stroke-width="2.5" />
+
+  <!-- Free-Throw Circle -->
+  <path d="M 326 228 A 74 74 0 0 0 474 228" fill="none" stroke="#111111" stroke-width="2.5" />
+  <path d="M 326 228 A 74 74 0 0 1 474 228" fill="none" stroke="#111111" stroke-width="2" stroke-dasharray="8,6" />
+
+  <!-- Backboard & Hoop -->
+  <line x1="350" y1="54" x2="450" y2="54" stroke="#111111" stroke-width="5" stroke-linecap="square" />
+  <circle cx="400" cy="82" r="16" fill="#ffffff" stroke="#f97316" stroke-width="4.5" />
+
+  <!-- Top Header Badges -->
+  <rect x="54" y="44" width="224" height="30" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.75" />
+  <text x="166" y="64" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#111111">
+    MODULE 2 • SCORING ZONES
+  </text>
+
+  <rect x="554" y="44" width="192" height="30" rx="4" fill="#f0fdf4" stroke="#15803d" stroke-width="1.75" />
+  <text x="650" y="64" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#15803d">
+    ZONES MAPPED ✓ (+15 XP)
+  </text>
+
+  <!-- Paint / Key Callout -->
+  <rect x="312" y="132" width="176" height="44" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="400" y="151" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#1d4ed8">
+    THE PAINT (2 PTS)
+  </text>
+  <text x="400" y="167" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#111111">
+    3-Second Offense Limit
+  </text>
+
+  <!-- Free-Throw Line Callout -->
+  <rect x="304" y="246" width="192" height="32" rx="4" fill="#ffffff" stroke="#111111" stroke-width="2" />
+  <text x="400" y="266" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#111111">
+    FREE-THROW LINE (1 PT)
+  </text>
+
+  <!-- 3-Point Arc Callout (Left & Right) -->
+  <rect x="64" y="338" width="188" height="44" rx="4" fill="#ffffff" stroke="#111111" stroke-width="2" />
+  <text x="158" y="357" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#111111">
+    3-POINT ZONE (3 PTS)
+  </text>
+  <text x="158" y="373" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#4b5563">
+    Both feet behind the arc
+  </text>
+
+  <rect x="548" y="338" width="188" height="44" rx="4" fill="#ffffff" stroke="#111111" stroke-width="2" />
+  <text x="642" y="357" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#111111">
+    BOUNDARY LINES
+  </text>
+  <text x="642" y="373" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#4b5563">
+    Sideline &amp; Baseline rules
+  </text>
+</svg>

@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College View Basketball Fundamentals Case Study — Leon Hayes</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Global Design System Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Navigation & Footer Web Components -->
+    <script src="components/main-nav.js" defer></script>
+    <script src="components/main-footer.js" defer></script>
+  </head>
+
+  <body class="bg-white text-black min-h-screen">
+    <!-- Centrally Managed Web Component Navigation -->
+    <main-nav></main-nav>
+
+    <!-- Main Container Constrained to Max 1200px -->
+    <div class="max-w-[1200px] mx-auto px-4 md:px-8 py-4 md:py-8">
+      <!-- 16/9 Featured Hero Simulator Preview -->
+      <div class="mb-10">
+        <a
+          href="https://leon3525.github.io/basketball-camp/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group block relative aspect-video w-full overflow-hidden border border-gray-200 rounded-sm bg-[#fef3c7] focus-ring-accent"
+          aria-label="Launch College View Basketball Fundamentals live course in a new tab"
+        >
+          <img
+            src="images/bball/bball-sim-playbook-drive.svg"
+            alt="Interactive Scoring Drive court diagram showing a three-step pass, dribble, and layup play"
+            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.01]"
+          />
+        </a>
+      </div>
+
+      <!-- Hero Title & Subheading -->
+      <div class="mb-12 max-w-3xl">
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="card-tag">2026</span>
+          <span class="card-tag">Custom Web Course</span>
+          <span class="card-tag card-tag-accent">SME Collaboration</span>
+          <span class="card-tag">Youth Training</span>
+        </div>
+        <h1
+          class="text-3xl md:text-5xl font-bold tracking-tight mb-3 text-black"
+        >
+          College View: Basketball Fundamentals
+        </h1>
+        <p
+          class="text-lg md:text-xl font-serif text-gray-700 tracking-tight italic"
+        >
+          Helping first-time players build court confidence before practice even
+          starts
+        </p>
+      </div>
+
+      <!-- Context & Metadata Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start mb-12">
+        <!-- Overview Section -->
+        <div class="md:col-span-2 space-y-8 border border-gray-200 p-8">
+          <div>
+            <h2 class="section-eyebrow mb-2">Overview</h2>
+            <p class="text-base md:text-lg text-gray-700 leading-relaxed mb-4">
+              First-time basketball players often step onto the court without
+              basic sports knowledge—unsure where boundaries are, what a
+              referee's whistle means, or where to move when a teammate has the
+              ball. Partnering directly with the team's Head Coach, I designed a
+              4-module interactive training camp that young players can complete
+              at home in short, self-paced sessions so they arrive at practice
+              knowing the basics and ready to play.
+            </p>
+            <div class="outcome-border-accent pl-3 py-0.5">
+              <p
+                class="text-xs md:text-sm font-semibold text-black tracking-tight leading-snug"
+              >
+                Turned beginner rule confusion into 9 hands-on court drills with
+                automatic XP tracking and a printable completion certificate
+              </p>
+            </div>
+          </div>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap items-center gap-4">
+            <a
+              href="https://leon3525.github.io/basketball-camp/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary focus-ring-accent"
+            >
+              Launch Live Course &rarr;
+            </a>
+            <a
+              href="#process"
+              class="text-xs md:text-sm font-mono text-gray-700 hover:text-black underline underline-offset-4 px-2 py-2 focus-ring-accent"
+            >
+              See Collaboration Process &darr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Metadata Panel -->
+        <div class="bg-gray-50 border border-gray-200 p-8 space-y-6">
+          <div>
+            <h3 class="section-eyebrow mb-1">Partner / SME</h3>
+            <p class="text-sm md:text-base font-bold text-black">
+              College View Head Coach
+            </p>
+          </div>
+          <div>
+            <h3 class="section-eyebrow mb-1">Role</h3>
+            <p class="text-sm md:text-base font-bold text-black">
+              Instructional Designer &amp; Developer
+            </p>
+          </div>
+          <div>
+            <h3 class="section-eyebrow mb-1">Deliverable</h3>
+            <p
+              class="text-xs md:text-sm font-mono text-gray-800 leading-relaxed"
+            >
+              4-Module Interactive Course<br />
+              Custom SVG Court Simulators<br />
+              Browser-Saved XP &amp; Certificate
+            </p>
+          </div>
+          <div>
+            <h3 class="section-eyebrow mb-1">Turnaround</h3>
+            <p class="text-sm md:text-base font-bold text-black">
+              2 Weeks (2026)
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN CASE STUDY SECTIONS -->
+      <main class="space-y-16">
+        <!-- SECTION 1: The Problem & Audience -->
+        <section
+          id="problem"
+          class="space-y-6 scroll-mt-8 border-t border-gray-200 pt-12"
+        >
+          <div class="max-w-3xl space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold tracking-tight text-black">
+              The Problem: Sideline Overwhelm for New Players
+            </h2>
+            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+              When kids join a team with zero basketball background, basic
+              concepts—like staying in bounds, not double-dribbling, or guarding
+              their assigned player—feel overwhelming. Coaches end up spending
+              valuable practice minutes explaining basic terms instead of
+              running drills, and first-time players feel hesitant or left
+              behind.
+            </p>
+            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+              Parents and coaches needed a simple, low-pressure way for kids to
+              learn the fundamentals at home before stepping onto the hardwood.
+            </p>
+          </div>
+        </section>
+
+        <!-- SECTION 2: Collaborating With the Head Coach -->
+        <section
+          id="process"
+          class="space-y-8 scroll-mt-8 border-t border-gray-200 pt-12"
+        >
+          <div class="max-w-3xl space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold tracking-tight text-black">
+              How We Built It: Collaborating With the Head Coach
+            </h2>
+            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+              Whether I am working with a sports coach, a tutor, or a parent,
+              my process keeps things fast and focused on what the student
+              actually needs right now. Here is how we took this course from a
+              quick conversation to a live training tool:
+            </p>
+          </div>
+
+          <!-- 3-Step Collaboration Process Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div
+              class="border border-gray-200 bg-gray-50/50 p-6 space-y-2.5 rounded-sm"
+            >
+              <span class="section-eyebrow mb-0 block">Step 01 • Kickoff</span>
+              <h3 class="font-bold text-lg text-black">
+                Pinpoint Day-One Bottlenecks
+              </h3>
+              <p class="text-sm md:text-base text-gray-700 leading-relaxed">
+                I interviewed the Head Coach to identify the exact habits that
+                trip up beginners—like crowding around the ball like magnets,
+                losing track of offense vs. defense, and freezing on the
+                whistle.
+              </p>
+            </div>
+
+            <div
+              class="border border-gray-200 bg-gray-50/50 p-6 space-y-2.5 rounded-sm"
+            >
+              <span class="section-eyebrow mb-0 block">Step 02 • Scope</span>
+              <h3 class="font-bold text-lg text-black">
+                Cut the Fluff to 4 Core Modules
+              </h3>
+              <p class="text-sm md:text-base text-gray-700 leading-relaxed">
+                Instead of overwhelming kids with an entire rulebook, we focused
+                strictly on four essentials: Rules &amp; Calls, Court Lines
+                &amp; Points, Dribble &amp; Pass Decisions, and Team Spacing
+                &amp; Defense.
+              </p>
+            </div>
+
+            <div
+              class="border border-gray-200 bg-gray-50/50 p-6 space-y-2.5 rounded-sm"
+            >
+              <span class="section-eyebrow mb-0 block"
+                >Step 03 • Coach Review</span
+              >
+              <h3 class="font-bold text-lg text-black">
+                Match Practice Cues
+              </h3>
+              <p class="text-sm md:text-base text-gray-700 leading-relaxed">
+                We reviewed every court diagram and quiz prompt together so the
+                coaching tips on screen match the exact language players hear at
+                practice.
+              </p>
+            </div>
+          </div>
+
+          <!-- Placeholder Testimonial Quote -->
+          <blockquote
+            class="border-l-4 border-black bg-gray-50 p-6 md:p-8 rounded-sm max-w-3xl space-y-2"
+          >
+            <p class="text-base md:text-lg font-serif italic text-gray-800">
+              &ldquo;[Placeholder Quote: Add a short note from the Head Coach or
+              a parent here about how walking through the court drills at home
+              helped first-time players recognize spacing and feel confident at
+              practice.]&rdquo;
+            </p>
+            <footer class="text-xs font-mono text-gray-600 uppercase">
+              &mdash; Head Coach, College View Basketball (Placeholder)
+            </footer>
+          </blockquote>
+        </section>
+
+        <!-- SECTION 3: Inside the Interactive Modules -->
+        <section
+          id="modules"
+          class="space-y-8 scroll-mt-8 border-t border-gray-200 pt-12"
+        >
+          <div class="max-w-3xl space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold tracking-tight text-black">
+              Designed for Young Learners &amp; Busy Families
+            </h2>
+            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+              Kids learn by doing—not by reading walls of text. Each module pairs
+              clean court visuals with instant feedback, XP points, and a
+              printable <strong>Game-Day Ready Certificate</strong> at the end.
+              Everything runs right in a web browser with zero logins or
+              downloads required.
+            </p>
+          </div>
+
+          <!-- Two 16:9 Court Simulator Previews -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <figure class="space-y-3">
+              <div
+                class="overflow-hidden border border-gray-200 rounded-sm bg-[#fef3c7]"
+              >
+                <img
+                  src="images/bball/bball-sim-scoring-zones.svg"
+                  alt="Module 2 interactive court diagram highlighting the Paint, Free-Throw Line, and 3-Point Arc"
+                  class="w-full h-auto block"
+                />
+              </div>
+              <figcaption
+                class="text-xs font-mono text-gray-600 leading-relaxed"
+              >
+                <strong>Module 2 • Court Lines &amp; Scoring Zones:</strong>
+                Players tap court areas to learn 1-, 2-, and 3-point boundaries
+                before testing their recognition.
+              </figcaption>
+            </figure>
+
+            <figure class="space-y-3">
+              <div
+                class="overflow-hidden border border-gray-200 rounded-sm bg-[#fef3c7]"
+              >
+                <img
+                  src="images/bball/bball-sim-defense-spacing.svg"
+                  alt="Module 4 interactive defense simulator showing the Ball-You-Hoop shield line"
+                  class="w-full h-auto block"
+                />
+              </div>
+              <figcaption
+                class="text-xs font-mono text-gray-600 leading-relaxed"
+              >
+                <strong>Module 4 • Spacing &amp; Defense Lab:</strong>
+                Players compare bunched &ldquo;Magnet Ball&rdquo; vs. Pro
+                Spacing and slide a defender onto the Ball&ndash;You&ndash;Hoop
+                line.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- FINAL CTA CONTACT BANNER -->
+        <section
+          class="space-y-6 border-t border-gray-200 pt-16 pb-4"
+          aria-labelledby="cta-heading"
+        >
+          <div
+            class="bg-gray-50 border border-gray-200 p-8 md:p-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 rounded-sm"
+          >
+            <div class="space-y-3 max-w-xl">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shrink-0"
+                ></span>
+                <span class="section-eyebrow mb-0"
+                  >Available for short-term custom builds (1–6 weeks)</span
+                >
+              </div>
+              <h2
+                id="cta-heading"
+                class="text-xl md:text-2xl font-bold tracking-tight text-black"
+              >
+                Need a quick, custom
+                <span class="italic font-serif font-normal text-gray-700"
+                  >online learning module</span
+                >
+                for your student or team?
+              </h2>
+              <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+                Whether your student needs focused catch-up practice in a core
+                school subject or step-by-step fundamentals for a sport, I
+                collaborate with parents, tutors, and coaches to turn tough
+                topics into clear, interactive modules on fast timelines.
+              </p>
+            </div>
+
+            <a
+              href="hit-me-up.html"
+              class="btn-primary focus-ring-accent inline-flex items-center space-x-2 shrink-0"
+            >
+              <span>Hit Me Up</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <main-footer></main-footer>
+    </div>
+
+    <!-- Mobile Navigation Script -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const toggleBtn = document.getElementById("menu-toggle");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const openIcon = document.getElementById("menu-open-icon");
+        const closeIcon = document.getElementById("menu-close-icon");
+
+        if (toggleBtn && mobileMenu) {
+          toggleBtn.addEventListener("click", () => {
+            const isExpanded =
+              toggleBtn.getAttribute("aria-expanded") === "true";
+            toggleBtn.setAttribute("aria-expanded", !isExpanded);
+            mobileMenu.classList.toggle("hidden");
+            openIcon.classList.toggle("hidden");
+            closeIcon.classList.toggle("hidden");
+          });
+
+          document.addEventListener("keydown", (e) => {
+            if (
+              e.key === "Escape" &&
+              toggleBtn.getAttribute("aria-expanded") === "true"
+            ) {
+              toggleBtn.setAttribute("aria-expanded", "false");
+              mobileMenu.classList.add("hidden");
+              openIcon.classList.remove("hidden");
+              closeIcon.classList.add("hidden");
+              toggleBtn.focus();
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

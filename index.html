@@ -59,129 +59,279 @@
           </div>
         </section>
 
-        <!-- Work Showcase Section -->
+        <!-- Work Showcase Section (2x2 Case Studies Grid) -->
         <section id="work" class="section-block">
           <div class="max-w-2xl mb-12 space-y-2">
-            <h2 class="section-eyebrow">Real Projects</h2>
+            <h2 class="section-eyebrow">Case Studies</h2>
             <p class="text-base md:text-lg text-gray-700 leading-relaxed">
-              Measurable outcomes. See how I turn complex problems into
+              Real projects. Measurable outcomes. See how I turn complex problems into
               intuitive experiences that drive results.
             </p>
           </div>
 
-          <!-- Flagship Case Study 1: Modular Course Component System -->
-          <article>
-            <div class="space-y-6">
-              <!-- Interactive Hero Slider Frame -->
-              <div
-                class="relative w-full aspect-[16/9] bg-gray-100 border border-gray-200 rounded-sm overflow-hidden select-none group shadow-sm"
-              >
-                <!-- LAYER 2: AFTER IMAGE -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <!-- Case Study 1: Modular Course Component System -->
+            <article class="flex flex-col justify-between h-full">
+              <div>
+                <!-- Interactive Hero Slider Frame -->
                 <div
-                  class="absolute inset-0 w-full h-full bg-gray-50 flex items-center justify-center"
+                  class="relative w-full aspect-[4/3] bg-gray-100 border border-gray-200 rounded-sm overflow-hidden select-none group shadow-sm mb-3"
                 >
-                  <img
-                    src="Images/ZaraIntro1@5x.png"
-                    alt="Zara welcoming the reader in her transformed interdisciplinary state: 'I will be your companion as you explore this case study. Let's get started!'"
-                    class="w-full h-full object-contain"
-                  />
-                </div>
-
-                <!-- LAYER 1: BEFORE IMAGE -->
-                <div
-                  id="card-before-layer"
-                  class="absolute inset-0 w-full h-full bg-white flex items-center justify-center border-r border-black/20"
-                  style="clip-path: inset(0 100% 0 0)"
-                >
-                  <img
-                    src="Images/ZaraIntro2@5x.png"
-                    alt="Zara introducing herself in her initial single-discipline state: 'Hi, I'm Zara.'"
-                    class="w-full h-full object-contain"
-                  />
-                </div>
-
-                <!-- SLIDER DIVIDER LINE & DRAG HANDLE -->
-                <div
-                  id="card-slider-handle"
-                  class="absolute top-0 bottom-0 w-0.5 bg-black pointer-events-none z-10"
-                  style="left: 0%"
-                >
+                  <!-- LAYER 2: AFTER IMAGE -->
                   <div
-                    class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-7 h-7 bg-black text-white rounded-full flex items-center justify-center shadow-md border-2 border-white text-[9px] font-mono"
+                    class="absolute inset-0 w-full h-full bg-gray-50 flex items-center justify-center"
                   >
-                    &#10094;&#10095;
+                    <img
+                      src="Images/ZaraIntro1@5x.png"
+                      alt="Zara welcoming the reader in her transformed interdisciplinary state: 'I will be your companion as you explore this case study. Let's get started!'"
+                      class="w-full h-full object-contain"
+                    />
+                  </div>
+
+                  <!-- LAYER 1: BEFORE IMAGE -->
+                  <div
+                    id="card-before-layer"
+                    class="absolute inset-0 w-full h-full bg-white flex items-center justify-center border-r border-black/20"
+                    style="clip-path: inset(0 100% 0 0)"
+                  >
+                    <img
+                      src="Images/ZaraIntro2@5x.png"
+                      alt="Zara introducing herself in her initial single-discipline state: 'Hi, I'm Zara.'"
+                      class="w-full h-full object-contain"
+                    />
+                  </div>
+
+                  <!-- SLIDER DIVIDER LINE & DRAG HANDLE -->
+                  <div
+                    id="card-slider-handle"
+                    class="absolute top-0 bottom-0 w-0.5 bg-black pointer-events-none z-10"
+                    style="left: 0%"
+                  >
+                    <div
+                      class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-7 h-7 bg-black text-white rounded-full flex items-center justify-center shadow-md border-2 border-white text-[9px] font-mono"
+                    >
+                      &#10094;&#10095;
+                    </div>
+                  </div>
+
+                  <!-- ACCESSIBLE RANGE INPUT CONTROL -->
+                  <input
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="0"
+                    id="card-juxtapose-slider"
+                    aria-label="Interactive Zara introductory comparison slider"
+                    class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20 focus-ring-accent"
+                    oninput="updateCardSlider(this.value)"
+                  />
+                </div>
+
+                <!-- Slider Micro-Instructions & Indicators -->
+                <div
+                  class="flex justify-between items-center px-1 text-xs text-gray-500 font-mono mb-4"
+                >
+                  <span>Drag slider or use arrow keys</span>
+                  <div
+                    class="bg-gray-50 border border-gray-200 px-3 py-1 rounded-full flex items-center space-x-2"
+                    aria-hidden="true"
+                  >
+                    <span
+                      id="card-dot-left"
+                      class="w-2 h-2 rounded-full bg-gray-300 transition-colors duration-150"
+                    ></span>
+                    <span class="text-[9px] font-mono text-gray-400">/</span>
+                    <span
+                      id="card-dot-right"
+                      class="w-2 h-2 rounded-full bg-black transition-colors duration-150"
+                    ></span>
                   </div>
                 </div>
 
-                <!-- ACCESSIBLE RANGE INPUT CONTROL -->
-                <input
-                  type="range"
-                  min="0"
-                  max="100"
-                  value="0"
-                  id="card-juxtapose-slider"
-                  aria-label="Interactive Zara introductory comparison slider"
-                  class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20 focus-ring-accent"
-                  oninput="updateCardSlider(this.value)"
-                />
+                <!-- Card Content Block -->
+                <a href="is-case-study.html" class="group block">
+                  <!-- Tags -->
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="card-tag">2026</span>
+                    <span class="card-tag">Design System</span>
+                    <span class="card-tag card-tag-accent">WCAG 2.1 AA</span>
+                    <span class="card-tag">Gamification</span>
+                  </div>
+
+                  <!-- Headline -->
+                  <h3
+                    class="text-lg md:text-xl font-bold group-hover:text-gray-600 transition-colors mb-3 text-black"
+                  >
+                    Modular Course Component System
+                  </h3>
+
+                  <!-- Description -->
+                  <p
+                    class="text-base md:text-lg text-gray-700 leading-relaxed mb-8"
+                  >
+                    <strong>Scalable design system & course suite</strong>
+                    engineered to support interdisciplinary student progression
+                    across a 6 course curriculum. Features responsive UI
+                    patterns, WCAG 2.1 AA accessible ARIA components, and
+                    character-driven storytelling.
+                  </p>
+                </a>
               </div>
 
-              <!-- Slider Micro-Instructions & Indicators -->
-              <div
-                class="flex justify-between items-center px-1 text-xs text-gray-500 font-mono"
+              <!-- Bottom: Outcome & Button -->
+              <a href="is-case-study.html" class="group block mt-auto space-y-6">
+                <!-- Outcome Line -->
+                <div class="outcome-border-accent pl-3 py-0.5">
+                  <p
+                    class="text-xs md:text-sm font-semibold text-black tracking-tight leading-snug"
+                  >
+                    <span class="text-accent font-bold">100%</span> WCAG 2.1 AA
+                    Compliance across multi-course LMS deployment
+                  </p>
+                </div>
+
+                <!-- Styled Button -->
+                <div>
+                  <span
+                    class="btn-primary px-6 py-2.5 text-sm md:text-base group-hover:bg-gray-800 transition-colors"
+                  >
+                    View Case Study &rarr;
+                  </span>
+                </div>
+              </a>
+            </article>
+
+            <!-- Case Study 2: College View Basketball Fundamentals -->
+            <article class="flex flex-col justify-between h-full">
+              <div>
+                <a href="basketball-case-study.html" class="group block">
+                  <!-- 4:3 Court Preview Thumbnail -->
+                  <div
+                    class="aspect-[4/3] w-full overflow-hidden border border-gray-200 rounded-sm bg-[#fef3c7] shadow-sm mb-3 transition-transform group-hover:scale-[0.99]"
+                  >
+                    <img
+                      src="Images/bball/basketball-card-thumb.svg"
+                      alt="College View Basketball Fundamentals interactive half-court preview"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+
+                  <!-- Matching Micro-Metadata Strip -->
+                  <div
+                    class="flex justify-between items-center px-1 text-xs text-gray-500 font-mono mb-4"
+                  >
+                    <span>Interactive SVG court simulators</span>
+                    <span
+                      class="bg-gray-50 border border-gray-200 px-3 py-1 rounded-full text-[11px] font-mono text-gray-600"
+                    >
+                      4 Modules &bull; 9 Labs
+                    </span>
+                  </div>
+
+                  <!-- Tags -->
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="card-tag">2026</span>
+                    <span class="card-tag">Custom Web Course</span>
+                    <span class="card-tag card-tag-accent"
+                      >SME Collaboration</span
+                    >
+                    <span class="card-tag">Youth Training</span>
+                  </div>
+
+                  <!-- Headline -->
+                  <h3
+                    class="text-lg md:text-xl font-bold group-hover:text-gray-600 transition-colors mb-3 text-black"
+                  >
+                    College View Rec Basketball Fundamentals
+                  </h3>
+
+                  <!-- Description -->
+                  <p
+                    class="text-base md:text-lg text-gray-700 leading-relaxed mb-8"
+                  >
+                    <strong>4-module interactive training course</strong>
+                    built with a youth Head Coach to prepare first-time players
+                    for practice. Features custom SVG court simulators,
+                    automatic XP tracking, and a printable completion
+                    certificate.
+                  </p>
+                </a>
+              </div>
+
+              <!-- Bottom: Outcome & Button -->
+              <a
+                href="basketball-case-study.html"
+                class="group block mt-auto space-y-6"
               >
-                <span>Drag slider or use arrow keys</span>
-                <div
-                  class="bg-gray-50 border border-gray-200 px-3 py-1 rounded-full flex items-center space-x-2"
-                  aria-hidden="true"
-                >
-                  <span
-                    id="card-dot-left"
-                    class="w-2 h-2 rounded-full bg-gray-300 transition-colors duration-150"
-                  ></span>
-                  <span class="text-[9px] font-mono text-gray-400">/</span>
-                  <span
-                    id="card-dot-right"
-                    class="w-2 h-2 rounded-full bg-black transition-colors duration-150"
-                  ></span>
-                </div>
-              </div>
-
-              <!-- Card Content Block -->
-              <a href="is-case-study.html" class="group block space-y-4">
-                <!-- Tags -->
-                <div class="flex flex-wrap gap-2 pt-2">
-                  <span class="card-tag">2026</span>
-                  <span class="card-tag">Design System</span>
-                  <span class="card-tag card-tag-accent">WCAG 2.1 AA</span>
-                  <span class="card-tag">Gamification</span>
+                <!-- Outcome Line -->
+                <div class="outcome-border-accent pl-3 py-0.5">
+                  <p
+                    class="text-xs md:text-sm font-semibold text-black tracking-tight leading-snug"
+                  >
+                    <span class="text-accent font-bold">9 interactive drills</span>
+                    turning beginner rule confusion into self-paced practice
+                    readiness
+                  </p>
                 </div>
 
-                <!-- Headline -->
-                <h3
-                  class="text-xl md:text-2xl font-bold group-hover:text-gray-600 transition-colors text-black"
-                >
-                  Modular Course Component System
-                </h3>
+                <!-- Styled Button -->
+                <div>
+                  <span
+                    class="btn-primary px-6 py-2.5 text-sm md:text-base group-hover:bg-gray-800 transition-colors"
+                  >
+                    View Case Study &rarr;
+                  </span>
+                </div>
+              </a>
+            </article>
 
-                <!-- Description -->
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
-                  <strong>Scalable design system & course suite</strong>
-                  engineered to support interdisciplinary student progression
-                  across a 6 course curriculum. Features responsive UI patterns,
-                  WCAG 2.1 AA accessible ARIA components, and character-driven
-                  storytelling.
-                </p>
+            <!-- Case Study 3: Motion Graphic Template Design -->
+            <article>
+              <a
+                href="mogrt-case-study.html"
+                class="group block h-full flex flex-col justify-between"
+              >
+                <div>
+                  <div
+                    class="bg-gray-100 aspect-[4/3] w-full flex items-center justify-center border border-gray-200 mb-6 transition-transform group-hover:scale-[0.99]"
+                  >
+                    <span
+                      class="text-gray-400 font-mono text-sm md:text-base text-center px-4"
+                      >[Motion Graphic Template Placeholder]</span
+                    >
+                  </div>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="card-tag">2026</span>
+                    <span class="card-tag">MOGRT</span>
+                    <span class="card-tag">After Effects</span>
+                    <span class="card-tag">Premiere Pro</span>
+                  </div>
+                  <h3
+                    class="text-lg md:text-xl font-bold group-hover:text-gray-600 transition-colors mb-3 text-black"
+                  >
+                    Motion Graphic Template Design
+                  </h3>
+                  <p
+                    class="text-base md:text-lg text-gray-700 leading-relaxed mb-8"
+                  >
+                    <strong>Reusable motion graphics toolkit</strong> engineered
+                    to standardize video production across course modules.
+                    Features customizable title cards, lower thirds, callout
+                    overlays, and animated transition assets built for rapid
+                    delivery.
+                  </p>
+                </div>
 
-                <!-- Bottom: Outcome & Button -->
-                <div class="pt-4 space-y-6">
+                <div class="mt-auto space-y-6">
                   <!-- Outcome Line -->
-                  <div class="outcome-border-accent pl-3 py-0.5">
+                  <div
+                    class="outcome-border-accent pl-3 py-0.5 flex items-start space-x-2"
+                  >
                     <p
                       class="text-xs md:text-sm font-semibold text-black tracking-tight leading-snug"
                     >
-                      <span class="text-accent font-bold">100%</span> WCAG 2.1
-                      AA Compliance across multi-course LMS deployment
+                      Accelerated post-production turnarounds while maintaining
+                      institutional visual brand standards
                     </p>
                   </div>
 
@@ -195,61 +345,66 @@
                   </div>
                 </div>
               </a>
-            </div>
-          </article>
-        </section>
-
-        <!-- SECTION: Services -->
-        <section
-          id="toolkit"
-          aria-labelledby="toolkit-heading"
-          class="section-block space-y-6"
-        >
-          <h2 id="toolkit-heading" class="section-eyebrow">Services</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8">
-            <!-- Service Item 1 -->
-            <article
-              class="bg-gray-50 border border-gray-200 rounded-sm p-6 md:p-8 space-y-3 flex flex-col justify-between"
-            >
-              <div>
-                <h3 class="font-bold text-lg md:text-xl mb-2 text-black">
-                  Custom Web Components
-                </h3>
-                <p class="text-sm md:text-base text-gray-700 leading-relaxed">
-                  Bespoke interactive graphics and responsive, framework-free
-                  tools built natively for the web.
-                </p>
-              </div>
             </article>
 
-            <!-- Service Item 2 -->
-            <article
-              class="bg-gray-50 border border-gray-200 rounded-sm p-6 md:p-8 space-y-3 flex flex-col justify-between"
-            >
-              <div>
-                <h3 class="font-bold text-lg md:text-xl mb-2 text-black">
-                  H5P Multimedia
-                </h3>
-                <p class="text-sm md:text-base text-gray-700 leading-relaxed">
-                  Branching scenarios, interactive video, and bite-sized
-                  micro-learning modules.
-                </p>
-              </div>
-            </article>
+            <!-- Case Study 4: Emergency Response Training Naloxone (Narcan®) -->
+            <article>
+              <a
+                href="naloxone-case-study.html"
+                class="group block h-full flex flex-col justify-between"
+              >
+                <div>
+                  <img
+                    src="Images/naloxone-card-unsplash.jpg"
+                    alt="Emergency Response Training Naloxone (Narcan®) course preview"
+                    class="aspect-[4/3] w-full object-fill border border-gray-200 mb-6 transition-transform group-hover:scale-[0.99]"
+                  />
 
-            <!-- Service Item 3 -->
-            <article
-              class="bg-gray-50 border border-gray-200 rounded-sm p-6 md:p-8 space-y-3 flex flex-col justify-between"
-            >
-              <div>
-                <h3 class="font-bold text-lg md:text-xl mb-2 text-black">
-                  Motion Graphics
-                </h3>
-                <p class="text-sm md:text-base text-gray-700 leading-relaxed">
-                  Premium video titles, instructional content bumpers, and
-                  animated UI elements for modern learning media.
-                </p>
-              </div>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="card-tag">2026</span>
+                    <span class="card-tag">Articulate</span>
+                    <span class="card-tag">LXD</span>
+                    <span class="card-tag">eLearning</span>
+                  </div>
+                  <h3
+                    class="text-lg md:text-xl font-bold group-hover:text-gray-600 transition-colors mb-3 text-black"
+                  >
+                    Emergency Response Training Naloxone (Narcan®)
+                  </h3>
+                  <p
+                    class="text-base md:text-lg text-gray-700 leading-relaxed mb-8"
+                  >
+                    Practical <strong>eLearning course</strong> preparing
+                    learners for real emergency situations where timely
+                    intervention can save lives. Built in Articulate Rise with
+                    integrated Storyline blocks.
+                  </p>
+                </div>
+
+                <div class="mt-auto space-y-6">
+                  <!-- Outcome Line -->
+                  <div
+                    class="outcome-border-accent pl-3 py-0.5 flex items-start space-x-2"
+                  >
+                    <p
+                      class="text-xs md:text-sm font-semibold text-black tracking-tight leading-snug"
+                    >
+                      <span class="text-accent font-bold">100%</span> staff
+                      participation, strengthening organizational consistency in
+                      safety and care practices
+                    </p>
+                  </div>
+
+                  <!-- Styled Button -->
+                  <div>
+                    <span
+                      class="btn-primary px-6 py-2.5 text-sm md:text-base group-hover:bg-gray-800 transition-colors"
+                    >
+                      View Case Study &rarr;
+                    </span>
+                  </div>
+                </div>
+              </a>
             </article>
           </div>
         </section>
@@ -399,133 +554,57 @@
           </div>
         </section>
 
-        <!-- SECTION: Secondary Project Cards 2-Column Grid -->
+        <!-- SECTION: Services -->
         <section
-          id="secondary-projects"
-          aria-label="Secondary Case Studies"
-          class="section-block"
+          id="toolkit"
+          aria-labelledby="toolkit-heading"
+          class="section-block space-y-6"
         >
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <!-- Project Card 1: Motion Graphic Template Design -->
-            <article>
-              <a
-                href="mogrt-case-study.html"
-                class="group block h-full flex flex-col justify-between"
-              >
-                <div>
-                  <div
-                    class="bg-gray-100 aspect-[4/3] w-full flex items-center justify-center border border-gray-200 mb-6 transition-transform group-hover:scale-[0.99]"
-                  >
-                    <span
-                      class="text-gray-400 font-mono text-sm md:text-base text-center px-4"
-                      >[Motion Graphic Template Placeholder]</span
-                    >
-                  </div>
-                  <div class="flex flex-wrap gap-2 mb-4">
-                    <span class="card-tag">2026</span>
-                    <span class="card-tag">MOGRT</span>
-                    <span class="card-tag">After Effects</span>
-                    <span class="card-tag">Premiere Pro</span>
-                  </div>
-                  <h3
-                    class="text-lg md:text-xl font-bold group-hover:text-gray-600 transition-colors mb-3 text-black"
-                  >
-                    Motion Graphic Template Design
-                  </h3>
-                  <p
-                    class="text-base md:text-lg text-gray-700 leading-relaxed mb-8"
-                  >
-                    <strong>Reusable motion graphics toolkit</strong> engineered
-                    to standardize video production across course modules.
-                    Features customizable title cards, lower thirds, callout
-                    overlays, and animated transition assets built for rapid
-                    delivery.
-                  </p>
-                </div>
-
-                <div class="mt-auto space-y-6">
-                  <!-- Outcome Line -->
-                  <div
-                    class="outcome-border-accent pl-3 py-0.5 flex items-start space-x-2"
-                  >
-                    <p
-                      class="text-xs md:text-sm font-semibold text-black tracking-tight leading-snug"
-                    >
-                      Accelerated post-production turnarounds while maintaining
-                      institutional visual brand standards
-                    </p>
-                  </div>
-
-                  <!-- Styled Button -->
-                  <div>
-                    <span
-                      class="btn-primary px-6 py-2.5 text-sm md:text-base group-hover:bg-gray-800 transition-colors"
-                    >
-                      View Mini Case Study &rarr;
-                    </span>
-                  </div>
-                </div>
-              </a>
+          <h2 id="toolkit-heading" class="section-eyebrow">Services</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8">
+            <!-- Service Item 1 -->
+            <article
+              class="bg-gray-50 border border-gray-200 rounded-sm p-6 md:p-8 space-y-3 flex flex-col justify-between"
+            >
+              <div>
+                <h3 class="font-bold text-lg md:text-xl mb-2 text-black">
+                  Custom Web Components
+                </h3>
+                <p class="text-sm md:text-base text-gray-700 leading-relaxed">
+                  Bespoke interactive graphics and responsive, framework-free
+                  tools built natively for the web.
+                </p>
+              </div>
             </article>
 
-            <!-- Project Card 2: Emergency Response Training Naloxone (Narcan®) -->
-            <article>
-              <a
-                href="naloxone-case-study.html"
-                class="group block h-full flex flex-col justify-between"
-              >
-                <div>
-                  <img
-                    src="Images/naloxone-card-unsplash.jpg"
-                    alt="Emergency Response Training Naloxone (Narcan®) course preview"
-                    class="aspect-[4/3] w-full object-fill border border-gray-200 mb-6 transition-transform group-hover:scale-[0.99]"
-                  />
+            <!-- Service Item 2 -->
+            <article
+              class="bg-gray-50 border border-gray-200 rounded-sm p-6 md:p-8 space-y-3 flex flex-col justify-between"
+            >
+              <div>
+                <h3 class="font-bold text-lg md:text-xl mb-2 text-black">
+                  H5P Multimedia
+                </h3>
+                <p class="text-sm md:text-base text-gray-700 leading-relaxed">
+                  Branching scenarios, interactive video, and bite-sized
+                  micro-learning modules.
+                </p>
+              </div>
+            </article>
 
-                  <div class="flex flex-wrap gap-2 mb-4">
-                    <span class="card-tag">2026</span>
-                    <span class="card-tag">Articulate</span>
-                    <span class="card-tag">LXD</span>
-                    <span class="card-tag">eLearning</span>
-                  </div>
-                  <h3
-                    class="text-lg md:text-xl font-bold group-hover:text-gray-600 transition-colors mb-3 text-black"
-                  >
-                    Emergency Response Training Naloxone (Narcan®)
-                  </h3>
-                  <p
-                    class="text-base md:text-lg text-gray-700 leading-relaxed mb-8"
-                  >
-                    Practical <strong>eLearning course</strong> preparing
-                    learners for real emergency situations where timely
-                    intervention can save lives. Built in Articulate Rise with
-                    integrated Storyline blocks.
-                  </p>
-                </div>
-
-                <div class="mt-auto space-y-6">
-                  <!-- Outcome Line -->
-                  <div
-                    class="outcome-border-accent pl-3 py-0.5 flex items-start space-x-2"
-                  >
-                    <p
-                      class="text-xs md:text-sm font-semibold text-black tracking-tight leading-snug"
-                    >
-                      <span class="text-accent font-bold">100%</span> staff
-                      participation, strengthening organizational consistency in
-                      safety and care practices
-                    </p>
-                  </div>
-
-                  <!-- Styled Button -->
-                  <div>
-                    <span
-                      class="btn-primary px-6 py-2.5 text-sm md:text-base group-hover:bg-gray-800 transition-colors"
-                    >
-                      View Case Study &rarr;
-                    </span>
-                  </div>
-                </div>
-              </a>
+            <!-- Service Item 3 -->
+            <article
+              class="bg-gray-50 border border-gray-200 rounded-sm p-6 md:p-8 space-y-3 flex flex-col justify-between"
+            >
+              <div>
+                <h3 class="font-bold text-lg md:text-xl mb-2 text-black">
+                  Motion Graphics
+                </h3>
+                <p class="text-sm md:text-base text-gray-700 leading-relaxed">
+                  Premium video titles, instructional content bumpers, and
+                  animated UI elements for modern learning media.
+                </p>
+              </div>
             </article>
           </div>
         </section>
