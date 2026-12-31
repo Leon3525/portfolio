@@ -27,14 +27,18 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
           <!-- LEFT COLUMN: Heading, Selfie, Bio, Availability & CTA -->
           <div class="space-y-6">
+            <p class="section-eyebrow mb-0">
+              Available for short-term contract work (1–6 weeks)
+            </p>
+
             <h1
-              class="text-3xl md:text-5xl font-bold tracking-tight leading-tight text-black"
+              class="text-3xl md:text-5xl tracking-tight leading-tight text-black"
             >
               Hi, I'm Leon.
             </h1>
 
             <div
-              class="w-full bg-gray-100 border border-gray-200 rounded-sm overflow-hidden"
+              class="w-full bg-gray-100 border border-[#141413] overflow-hidden"
             >
               <img
                 src="Images/ArchSelfie.jpeg"
@@ -43,21 +47,12 @@
               />
             </div>
 
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+            <p class="text-gray-700 leading-relaxed">
               Denver based designer with 10+ years of experience creating
               engaging learning experiences for diverse users. I specialize in
               transforming complex challenges into user-centered design
               solutions.
             </p>
-
-            <div class="flex items-center space-x-2 pt-1">
-              <span
-                class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shrink-0"
-              ></span>
-              <p class="section-eyebrow text-gray-700 mb-0">
-                Available for short-term contract work (1–6 weeks)
-              </p>
-            </div>
 
             <!-- Primary CTA Action -->
             <div class="pt-2">
@@ -69,13 +64,15 @@
 
           <!-- RIGHT COLUMN: Experience & Education Frame -->
           <div>
-            <div class="bg-gray-50 border border-gray-200 p-6 md:p-8 space-y-6">
+            <div
+              class="bg-gray-50 border border-[#141413] p-6 md:p-8 space-y-6"
+            >
               <!-- Experience -->
               <div>
                 <h2 class="section-eyebrow mb-4">Experience</h2>
                 <div class="space-y-4 border-b border-gray-200 pb-6">
                   <div>
-                    <h3 class="font-bold text-base md:text-lg text-black">
+                    <h3 class="text-base md:text-lg text-black">
                       Instructional Content Developer
                     </h3>
                     <p class="text-xs md:text-sm text-gray-500 mt-0.5">
@@ -83,7 +80,7 @@
                     </p>
                   </div>
                   <div>
-                    <h3 class="font-bold text-base md:text-lg text-black">
+                    <h3 class="text-base md:text-lg text-black">
                       UX/UI Designer
                     </h3>
                     <p class="text-xs md:text-sm text-gray-500 mt-0.5">
@@ -91,7 +88,7 @@
                     </p>
                   </div>
                   <div>
-                    <h3 class="font-bold text-base md:text-lg text-black">
+                    <h3 class="text-base md:text-lg text-black">
                       Teacher - 5th Grade
                     </h3>
                     <p class="text-xs md:text-sm text-gray-500 mt-0.5">
@@ -106,7 +103,7 @@
                 <h2 class="section-eyebrow mb-4">Education</h2>
                 <div class="space-y-4 mb-6">
                   <div>
-                    <h3 class="font-bold text-base md:text-lg text-black">
+                    <h3 class="text-base md:text-lg text-black">
                       UX/UI Design Certificate
                     </h3>
                     <p class="text-xs md:text-sm text-gray-500 mt-0.5">
@@ -114,7 +111,7 @@
                     </p>
                   </div>
                   <div>
-                    <h3 class="font-bold text-base md:text-lg text-black">
+                    <h3 class="text-base md:text-lg text-black">
                       Master of Arts - Elementary Ed. (MA)
                     </h3>
                     <p class="text-xs md:text-sm text-gray-500 mt-0.5">
@@ -122,7 +119,7 @@
                     </p>
                   </div>
                   <div>
-                    <h3 class="font-bold text-base md:text-lg text-black">
+                    <h3 class="text-base md:text-lg text-black">
                       Bachelor of Fine Arts - Painting (BFA)
                     </h3>
                     <p class="text-xs md:text-sm text-gray-500 mt-0.5">
@@ -137,7 +134,7 @@
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                 <a
                   href="#"
-                  class="btn-primary text-center px-4 py-3 text-xs md:text-sm focus-ring-accent"
+                  class="btn-primary text-center px-4 py-3 text-xs focus-ring-accent"
                 >
                   Download Full CV
                 </a>
@@ -145,7 +142,7 @@
                   href="https://www.linkedin.com/in/leon-hayes/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="block text-center border border-black text-black px-4 py-3 text-xs md:text-sm font-medium hover:bg-black hover:text-white transition-all rounded-sm focus-ring-accent"
+                  class="flex items-center justify-center border-2 border-[#141413] text-[#141413] px-4 py-3 font-mono text-xs font-medium uppercase tracking-wider hover:bg-[#0038cc] hover:border-[#0038cc] hover:text-white transition-colors focus-ring-accent"
                 >
                   LinkedIn &#8599;
                 </a>
@@ -153,45 +150,30 @@
             </div>
           </div>
         </div>
+
+                <!-- TOOLS SECTION -->
+        <section
+          id="tools"
+          aria-labelledby="tools-heading"
+          class="section-block space-y-6"
+        >
+          <h2 id="tools-heading" class="section-eyebrow">Tools</h2>
+
+          <ul class="flex flex-wrap gap-2.5" aria-label="Tools">
+            <li class="card-tag px-3 py-1.5">HTML</li>
+            <li class="card-tag px-3 py-1.5">Figma</li>
+            <li class="card-tag px-3 py-1.5">Antigravity</li>
+            <li class="card-tag px-3 py-1.5">Gemini</li>
+            <li class="card-tag px-3 py-1.5">Claude</li>
+            <li class="card-tag px-3 py-1.5">D2L</li>
+            <li class="card-tag px-3 py-1.5">H5P</li>
+          </ul>
+        </section>
+
       </main>
 
       <!-- Footer -->
       <main-footer></main-footer>
     </div>
-
-    <!-- Mobile Menu Accessible Toggle Script -->
-    <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        const toggleBtn = document.getElementById("menu-toggle");
-        const mobileMenu = document.getElementById("mobile-menu");
-        const openIcon = document.getElementById("menu-open-icon");
-        const closeIcon = document.getElementById("menu-close-icon");
-
-        if (toggleBtn && mobileMenu) {
-          toggleBtn.addEventListener("click", () => {
-            const isExpanded =
-              toggleBtn.getAttribute("aria-expanded") === "true";
-            toggleBtn.setAttribute("aria-expanded", !isExpanded);
-            mobileMenu.classList.toggle("hidden");
-            openIcon.classList.toggle("hidden");
-            closeIcon.classList.toggle("hidden");
-          });
-
-          // Close menu on ESC key press
-          document.addEventListener("keydown", (e) => {
-            if (
-              e.key === "Escape" &&
-              toggleBtn.getAttribute("aria-expanded") === "true"
-            ) {
-              toggleBtn.setAttribute("aria-expanded", "false");
-              mobileMenu.classList.add("hidden");
-              openIcon.classList.remove("hidden");
-              closeIcon.classList.add("hidden");
-              toggleBtn.focus();
-            }
-          });
-        }
-      });
-    </script>
   </body>
 </html>

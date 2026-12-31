@@ -24,11 +24,11 @@
     <div class="max-w-[1200px] mx-auto px-4 md:px-8 py-4 md:py-8">
       <main class="w-full space-y-20">
         <!-- Hero Section -->
-        <section aria-label="Project Preview">
+        <section aria-label="Project Overview">
           <!-- 1. Featured Hero Image (Placed Top) -->
           <div class="mb-10">
             <div
-              class="aspect-[16/7] w-full border border-gray-200 overflow-hidden bg-gray-50 rounded-sm"
+              class="aspect-[16/7] w-full border border-[#141413] overflow-hidden bg-gray-50"
             >
               <img
                 src="Images/BxObsThumbnail@3x.png"
@@ -39,40 +39,44 @@
           </div>
 
           <!-- 2. Hero Title & Subheading -->
-          <div class="mb-12 max-w-3xl">
+          <div class="mb-10 max-w-3xl space-y-3">
+            <div class="flex flex-wrap gap-2">
+              <span class="card-tag">2025</span>
+              <span class="card-tag">UX Design</span>
+              <span class="card-tag card-tag-accent">Material Design 3</span>
+              <span class="card-tag">Figma</span>
+            </div>
             <h1
-              class="text-3xl md:text-5xl font-bold tracking-tight mb-3 text-black"
+              class="text-3xl md:text-5xl tracking-tight leading-tight text-black"
             >
               BxObs Assessment Assistant Applet
             </h1>
-            <p
-              class="text-lg md:text-xl font-serif text-gray-700 tracking-tight italic"
-            >
+            <p class="text-gray-700 leading-relaxed">
               Observation Tool for Psychologists
             </p>
           </div>
 
           <!-- 3. Context Overview & Metadata Panel -->
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+          <div
+            class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 items-start"
+          >
             <!-- Context & Problem -->
-            <div class="md:col-span-2 space-y-8 border border-gray-200 p-8">
-              <div>
-                <h2
-                  class="text-xl md:text-2xl font-bold tracking-tight text-black mb-3"
-                >
-                  Context
-                </h2>
-                <p
-                  class="text-base md:text-lg text-gray-700 leading-relaxed mb-6"
-                >
-                  BxObs (behavior observation) gives practicing psychologists
-                  the ability to collect observation data in real-time while
-                  streamlining the process for data analysis and reporting. The
-                  BxObs Applet is a companion to the Assessment Assistant Tool
-                  developed by Cerebral Code.
-                </p>
+            <div
+              class="md:col-span-2 space-y-6 bg-white border border-[#141413] p-6 md:p-8"
+            >
+              <div class="space-y-4">
+                <div>
+                  <h2 class="section-eyebrow mb-2">Context</h2>
+                  <p class="text-gray-700 leading-relaxed">
+                    BxObs (behavior observation) gives practicing psychologists
+                    the ability to collect observation data in real-time while
+                    streamlining the process for data analysis and reporting.
+                    The BxObs Applet is a companion to the Assessment Assistant
+                    Tool developed by Cerebral Code.
+                  </p>
+                </div>
                 <!-- Elevated Top CTA -->
-                <div class="flex flex-wrap items-center gap-4">
+                <div class="pt-1">
                   <a
                     href="hit-me-up.html"
                     class="btn-primary focus-ring-accent"
@@ -81,13 +85,10 @@
                   </a>
                 </div>
               </div>
+
               <div class="pt-6 border-t border-gray-200">
-                <h2
-                  class="text-xl md:text-2xl font-bold tracking-tight text-black mb-3"
-                >
-                  The Problem
-                </h2>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+                <h2 class="section-eyebrow mb-2">The Problem</h2>
+                <p class="text-gray-700 leading-relaxed">
                   Collecting and analyzing behavior data is often slow and
                   inefficient, especially with outdated methods like paper forms
                   and spreadsheets. Existing digital tools are often not
@@ -97,13 +98,10 @@
                   administrative burden and reduces time for student support.
                 </p>
               </div>
+
               <div class="pt-6 border-t border-gray-200">
-                <h2
-                  class="text-xl md:text-2xl font-bold tracking-tight text-black mb-3"
-                >
-                  The Solution
-                </h2>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+                <h2 class="section-eyebrow mb-2">The Solution</h2>
+                <p class="text-gray-700 leading-relaxed">
                   A streamlined, intuitive data collection resource built to
                   empower psychologists to gather accurate, actionable data and
                   enhance the overall effectiveness of their clinical services.
@@ -112,70 +110,59 @@
             </div>
 
             <!-- Metadata Panel -->
-            <div class="bg-gray-50 border border-gray-200 p-8 space-y-6">
+            <div
+              class="bg-gray-50 border border-[#141413] p-6 md:p-8 space-y-5"
+            >
               <div>
-                <h3
-                  class="text-xs font-mono uppercase tracking-wider text-gray-500 mb-1"
-                >
-                  Role
-                </h3>
-                <p class="text-sm md:text-base font-bold text-black">
+                <h3 class="section-eyebrow mb-1">Role</h3>
+                <span class="block text-sm md:text-base font-medium text-black">
                   UX Design
-                </p>
+                </span>
               </div>
               <div>
-                <h3
-                  class="text-xs font-mono uppercase tracking-wider text-gray-500 mb-1"
-                >
-                  Timeline
-                </h3>
-                <p class="text-sm md:text-base font-bold text-black">
+                <h3 class="section-eyebrow mb-1">Timeline</h3>
+                <span class="block text-sm md:text-base font-medium text-black">
                   1 Month Sprint (June 2025)
-                </p>
+                </span>
               </div>
               <div>
-                <h3
-                  class="text-xs font-mono uppercase tracking-wider text-gray-500 mb-1"
-                >
-                  Skills Demonstrated
-                </h3>
+                <h3 class="section-eyebrow mb-1">Skills Demonstrated</h3>
                 <ul
                   class="text-xs md:text-sm space-y-1.5 font-medium text-gray-700 leading-relaxed"
                 >
-                  <li>• UX Research & Wireframing</li>
-                  <li>• Rapid Interactive Prototyping</li>
-                  <li>• Design System Management</li>
-                  <li>• Component & Interface Design</li>
+                  <li>&bull; UX Research &amp; Wireframing</li>
+                  <li>&bull; Rapid Interactive Prototyping</li>
+                  <li>&bull; Design System Management</li>
+                  <li>&bull; Component &amp; Interface Design</li>
                 </ul>
               </div>
               <div>
-                <h3
-                  class="text-xs font-mono uppercase tracking-wider text-gray-500 mb-1"
+                <h3 class="section-eyebrow mb-1">Tools Stack</h3>
+                <span
+                  class="block text-xs font-mono text-gray-700 leading-relaxed"
                 >
-                  Tools Stack
-                </h3>
-                <p class="text-xs md:text-sm font-mono text-gray-800">
                   Figma / Google Material Design 3
-                </p>
+                </span>
               </div>
             </div>
           </div>
         </section>
 
         <!-- Value Proposition & Applet Preview Block -->
-        <section class="border-t border-gray-200 pt-16">
+        <section
+          class="section-block"
+          aria-labelledby="value-prop-heading"
+        >
           <div
-            class="bg-gray-50 border border-gray-200 p-8 md:p-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center rounded-sm"
+            class="bg-gray-50 border border-gray-200 p-6 md:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center"
           >
             <!-- Text Column -->
             <div class="md:col-span-7 space-y-6">
-              <div>
-                <h2
-                  class="text-xl md:text-2xl font-bold text-black tracking-tight mb-3"
-                >
+              <div class="space-y-2">
+                <h2 id="value-prop-heading" class="section-title">
                   BxObs (Behavior Observation Tool)
                 </h2>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   Designed to meet or exceed the effectiveness of existing
                   observation protocols, the BxObs Applet was developed using
                   core tenets of sampling as outlined by American Clinical
@@ -183,11 +170,11 @@
                   from empirical research practices.
                 </p>
               </div>
-              <div class="pt-4 border-t border-gray-200">
-                <h3 class="text-lg md:text-xl font-bold text-black mb-2">
+              <div class="pt-5 border-t border-gray-200 space-y-2">
+                <h3 class="text-lg md:text-xl text-black">
                   Trusted By Professional Practitioners
                 </h3>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   The BxObs Applet uses AI to generate concise reports and
                   visual charts that can be easily exported, making key insights
                   easy to share and understand. These streamlined outputs
@@ -201,9 +188,9 @@
 
             <!-- Phone Mockup Column -->
             <div
-              class="md:col-span-5 bg-gray-100 aspect-[3/4] border border-gray-200 rounded-sm flex items-center justify-center"
+              class="md:col-span-5 bg-white aspect-[3/4] border border-[#141413] flex items-center justify-center p-4"
             >
-              <span class="text-gray-400 font-mono text-sm md:text-base"
+              <span class="text-gray-500 font-mono text-xs md:text-sm text-center"
                 >[Applet Selection Screen UI]</span
               >
             </div>
@@ -211,102 +198,84 @@
         </section>
 
         <!-- What the Research Tells Us -->
-        <section class="space-y-10 border-t border-gray-200 pt-16">
+        <section
+          class="space-y-8 section-block"
+          aria-labelledby="research-heading"
+        >
           <div class="max-w-2xl">
-            <h2 class="text-xl md:text-2xl font-bold tracking-tight text-black">
+            <h2 id="research-heading" class="section-title">
               What the Research Tells Us
             </h2>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-            <div
-              class="bg-gray-50 border border-gray-200 p-8 space-y-4 rounded-sm"
-            >
-              <h3 class="text-lg font-bold text-black">
-                Users Need Utility & Efficiency
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-start">
+            <div class="bg-gray-50 border border-gray-200 p-6 md:p-8 space-y-4">
+              <h3 class="text-lg md:text-xl text-black">
+                Users Need Utility &amp; Efficiency
               </h3>
-              <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+              <p class="text-gray-700 leading-relaxed">
                 Through interviews with clinical and school psychologists, I
                 identified key pain points disrupting accuracy, efficiency, and
                 ease of use in existing observation workflows:
               </p>
               <ul
-                class="text-sm md:text-base space-y-2 text-gray-600 leading-relaxed border-l border-gray-200 pl-4"
+                class="text-sm md:text-base space-y-2.5 text-gray-700 leading-relaxed outcome-border-accent pl-4"
               >
                 <li>
-                  • Difficult to accurately observe/record behaviors during
+                  &bull; Difficult to accurately observe/record behaviors during
                   interval sampling without a visible timer.
                 </li>
                 <li>
-                  • Sessions become stressful when unable to "nudge" or adjust
-                  timers for real situations, forcing manual corrections.
+                  &bull; Sessions become stressful when unable to "nudge" or
+                  adjust timers for real situations, forcing manual corrections.
                 </li>
                 <li>
-                  • Lack of a pause button makes it hard to document unforeseen
-                  interruptions, causing incomplete data.
+                  &bull; Lack of a pause button makes it hard to document
+                  unforeseen interruptions, causing incomplete data.
                 </li>
                 <li>
-                  • Without clear displays for elapsed/remaining time, pacing
-                  observations reliably is challenging.
+                  &bull; Without clear displays for elapsed/remaining time,
+                  pacing observations reliably is challenging.
                 </li>
                 <li>
-                  • Exporting graphs and summaries manually is repetitive and
-                  prone to errors.
+                  &bull; Exporting graphs and summaries manually is repetitive
+                  and prone to errors.
                 </li>
               </ul>
             </div>
 
-            <div
-              class="bg-gray-50 border border-gray-200 p-8 space-y-4 rounded-sm"
-            >
-              <h3 class="text-lg font-bold text-black">
+            <div class="bg-gray-50 border border-gray-200 p-6 md:p-8 space-y-4">
+              <h3 class="text-lg md:text-xl text-black">
                 Psychometric Considerations
               </h3>
-              <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+              <p class="text-gray-700 leading-relaxed">
                 Collaborated with licensed experts to align with industry best
                 practices like the Revised Edition of the School Observation
                 Coding System (REDSOCS). Categories developed include:
               </p>
               <!-- Visual Tag Cloud -->
-              <div
-                class="flex flex-wrap gap-2 pt-2 text-xs md:text-sm font-mono"
-              >
-                <span
-                  class="border border-gray-200 bg-white px-3 py-1.5 text-gray-800 shadow-sm rounded-sm"
-                  >• Engaged in lesson</span
-                >
-                <span
-                  class="border border-gray-200 bg-white px-3 py-1.5 text-gray-800 shadow-sm rounded-sm"
-                  >• Working</span
-                >
-                <span
-                  class="border border-gray-200 bg-white px-3 py-1.5 text-gray-800 shadow-sm rounded-sm"
-                  >• Waiting</span
-                >
-                <span
-                  class="border border-gray-200 bg-white px-3 py-1.5 text-gray-800 shadow-sm rounded-sm"
-                  >• Following directions</span
-                >
-                <span
-                  class="border border-gray-200 bg-white px-3 py-1.5 text-gray-800 shadow-sm rounded-sm"
-                  >• Playing</span
-                >
-                <span
-                  class="border border-gray-200 bg-white px-3 py-1.5 text-gray-800 shadow-sm rounded-sm"
-                  >• Social Interaction</span
-                >
+              <div class="flex flex-wrap gap-2 pt-2">
+                <span class="card-tag">Engaged in lesson</span>
+                <span class="card-tag">Working</span>
+                <span class="card-tag">Waiting</span>
+                <span class="card-tag">Following directions</span>
+                <span class="card-tag">Playing</span>
+                <span class="card-tag">Social Interaction</span>
               </div>
             </div>
           </div>
         </section>
 
         <!-- Process & User Flows (Visual Pipeline) -->
-        <section class="space-y-8 border-t border-gray-200 pt-16">
-          <div class="max-w-2xl">
-            <h2 class="text-xl md:text-2xl font-bold tracking-tight text-black">
+        <section
+          class="space-y-8 section-block"
+          aria-labelledby="flows-heading"
+        >
+          <div class="max-w-2xl space-y-2">
+            <h2 id="flows-heading" class="section-title">
               User Experience Architecture
             </h2>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed mt-2">
+            <p class="text-gray-700 leading-relaxed">
               Balancing simplicity and clinical utility by removing overwhelming
               options while preserving robust data logging.
             </p>
@@ -314,81 +283,117 @@
 
           <div class="space-y-6">
             <!-- Flow 1 -->
-            <div class="bg-gray-50 border border-gray-200 p-6 rounded-sm">
-              <h3 class="text-base font-bold text-black mb-4">
+            <div class="bg-gray-50 border border-gray-200 p-6">
+              <h3 class="text-base md:text-lg text-black mb-4">
                 Starting a New Observation
               </h3>
               <div
                 class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs md:text-sm font-medium"
               >
                 <div
-                  class="bg-white border border-gray-200 p-4 shadow-sm flex items-center justify-between rounded-sm"
+                  class="bg-white border border-gray-200 p-4 flex items-center justify-between gap-2"
                 >
-                  <span>1. Open a new observation</span>
-                  <span class="hidden md:inline text-gray-300 font-bold"
+                  <span class="text-[#141413]">
+                    <span class="font-mono text-accent mr-1">01.</span>
+                    Open a new observation
+                  </span>
+                  <span
+                    class="hidden md:inline text-gray-400 font-mono"
+                    aria-hidden="true"
                     >&rarr;</span
                   >
                 </div>
                 <div
-                  class="bg-white border border-gray-200 p-4 shadow-sm flex items-center justify-between rounded-sm"
+                  class="bg-white border border-gray-200 p-4 flex items-center justify-between gap-2"
                 >
-                  <span>2. Choose a method</span>
-                  <span class="hidden md:inline text-gray-300 font-bold"
+                  <span class="text-[#141413]">
+                    <span class="font-mono text-accent mr-1">02.</span>
+                    Choose a method
+                  </span>
+                  <span
+                    class="hidden md:inline text-gray-400 font-mono"
+                    aria-hidden="true"
                     >&rarr;</span
                   >
                 </div>
                 <div
-                  class="bg-white border border-gray-200 p-4 shadow-sm flex items-center justify-between rounded-sm"
+                  class="bg-white border border-gray-200 p-4 flex items-center justify-between gap-2"
                 >
-                  <span>3. Define meta information</span>
-                  <span class="hidden md:inline text-gray-300 font-bold"
+                  <span class="text-[#141413]">
+                    <span class="font-mono text-accent mr-1">03.</span>
+                    Define meta information
+                  </span>
+                  <span
+                    class="hidden md:inline text-gray-400 font-mono"
+                    aria-hidden="true"
                     >&rarr;</span
                   >
                 </div>
                 <div
-                  class="bg-white border border-gray-200 p-4 shadow-sm flex items-center justify-between rounded-sm"
+                  class="bg-white border border-gray-200 p-4 flex items-center justify-between gap-2"
                 >
-                  <span>4. Begin observation</span>
+                  <span class="text-[#141413]">
+                    <span class="font-mono text-accent mr-1">04.</span>
+                    Begin observation
+                  </span>
                 </div>
               </div>
             </div>
 
             <!-- Flow 2 -->
-            <div class="bg-gray-50 border border-gray-200 p-6 rounded-sm">
-              <h3 class="text-base font-bold text-black mb-4">
+            <div class="bg-gray-50 border border-gray-200 p-6">
+              <h3 class="text-base md:text-lg text-black mb-4">
                 Exporting Observation Reports
               </h3>
               <div
                 class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs md:text-sm font-medium"
               >
                 <div
-                  class="bg-white border border-gray-200 p-4 shadow-sm flex items-center justify-between rounded-sm"
+                  class="bg-white border border-gray-200 p-4 flex items-center justify-between gap-2"
                 >
-                  <span>1. Finish observation</span>
-                  <span class="hidden md:inline text-gray-300 font-bold"
+                  <span class="text-[#141413]">
+                    <span class="font-mono text-accent mr-1">01.</span>
+                    Finish observation
+                  </span>
+                  <span
+                    class="hidden md:inline text-gray-400 font-mono"
+                    aria-hidden="true"
                     >&rarr;</span
                   >
                 </div>
                 <div
-                  class="bg-white border border-gray-200 p-4 shadow-sm flex items-center justify-between rounded-sm"
+                  class="bg-white border border-gray-200 p-4 flex items-center justify-between gap-2"
                 >
-                  <span>2. Review / export data at-a-glance</span>
-                  <span class="hidden md:inline text-gray-300 font-bold"
+                  <span class="text-[#141413]">
+                    <span class="font-mono text-accent mr-1">02.</span>
+                    Review / export data at-a-glance
+                  </span>
+                  <span
+                    class="hidden md:inline text-gray-400 font-mono"
+                    aria-hidden="true"
                     >&rarr;</span
                   >
                 </div>
                 <div
-                  class="bg-white border border-gray-200 p-4 shadow-sm flex items-center justify-between rounded-sm"
+                  class="bg-white border border-gray-200 p-4 flex items-center justify-between gap-2"
                 >
-                  <span>3. Generate AI report</span>
-                  <span class="hidden md:inline text-gray-300 font-bold"
+                  <span class="text-[#141413]">
+                    <span class="font-mono text-accent mr-1">03.</span>
+                    Generate AI report
+                  </span>
+                  <span
+                    class="hidden md:inline text-gray-400 font-mono"
+                    aria-hidden="true"
                     >&rarr;</span
                   >
                 </div>
                 <div
-                  class="bg-white border border-gray-200 p-4 shadow-sm flex items-center justify-between rounded-sm"
+                  class="bg-white border border-gray-200 p-4 flex items-center justify-between gap-2"
                 >
-                  <span>4. Export to case report</span>
+                  <span class="text-[#141413]">
+                    <span class="font-mono text-accent mr-1">04.</span>
+                    Export to case report
+                  </span>
                 </div>
               </div>
             </div>
@@ -397,332 +402,364 @@
 
         <!-- Design System / M3 -->
         <section
-          class="border-t border-gray-200 pt-16 grid grid-cols-1 md:grid-cols-3 gap-12 items-center"
+          class="section-block grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 items-center"
+          aria-labelledby="m3-heading"
         >
           <div class="space-y-3">
-            <h2 class="text-xl md:text-2xl font-bold text-black">
+            <h2 id="m3-heading" class="section-title">
               Google Material Design 3
             </h2>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+            <p class="text-gray-700 leading-relaxed">
               Selected for its adaptable guidelines and flexible components,
               ensuring product consistency with Cerebral Code's primary
               Assessment Assistant Tool and adhering to accessibility standards.
             </p>
           </div>
           <div
-            class="md:col-span-2 bg-gray-50 border border-gray-200 aspect-[16/8] flex items-center justify-center rounded-sm"
+            class="md:col-span-2 bg-gray-50 border border-[#141413] aspect-[16/8] flex items-center justify-center p-4"
           >
-            <span class="text-gray-400 font-mono text-sm md:text-base"
+            <span class="text-gray-500 font-mono text-xs md:text-sm text-center"
               >[Material Design 3 Kit Preview]</span
             >
           </div>
         </section>
 
         <!-- Core Methodologies Section -->
-        <section class="space-y-10 border-t border-gray-200 pt-16">
-          <div class="max-w-2xl">
-            <h2
-              class="text-xl md:text-2xl font-bold tracking-tight text-black mb-3"
-            >
+        <section
+          class="space-y-8 section-block"
+          aria-labelledby="methods-heading"
+        >
+          <div class="max-w-2xl space-y-2">
+            <h2 id="methods-heading" class="section-title">
               Breathing Life into Design
             </h2>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+            <p class="text-gray-700 leading-relaxed">
               I utilized a strict modular system of component variants to map
               out the application's core observation methodologies, making
               complex data logging feel effortless.
             </p>
           </div>
 
-          <!-- Interactive Tab Switcher Navigation -->
-          <div class="border-b border-gray-200 flex flex-wrap gap-2">
-            <button
-              onclick="switchTab('abc')"
-              id="tab-abc"
-              class="method-tab border-b-2 border-black text-black px-4 py-3 text-xs md:text-sm font-mono font-bold transition-colors focus-ring-accent"
-            >
-              ABC Tool
-            </button>
-            <button
-              onclick="switchTab('frequency')"
-              id="tab-frequency"
-              class="method-tab border-b-2 border-transparent text-gray-400 hover:text-black px-4 py-3 text-xs md:text-sm font-mono font-bold transition-colors focus-ring-accent"
-            >
-              Frequency Tool
-            </button>
-            <button
-              onclick="switchTab('narrative')"
-              id="tab-narrative"
-              class="method-tab border-b-2 border-transparent text-gray-400 hover:text-black px-4 py-3 text-xs md:text-sm font-mono font-bold transition-colors focus-ring-accent"
-            >
-              Narrative Tool
-            </button>
-            <button
-              onclick="switchTab('interval')"
-              id="tab-interval"
-              class="method-tab border-b-2 border-transparent text-gray-400 hover:text-black px-4 py-3 text-xs md:text-sm font-mono font-bold transition-colors focus-ring-accent"
-            >
-              Interval Tool
-            </button>
-          </div>
-
-          <!-- Tab Panels Container -->
-          <div class="bg-gray-50 border border-gray-200 p-6 md:p-10 rounded-sm">
-            <!-- Tool 1: ABC (Visible by Default) -->
+          <div>
+            <!-- Interactive Tab Switcher Navigation -->
             <div
-              id="panel-abc"
-              class="tab-panel grid grid-cols-1 md:grid-cols-2 gap-12 items-center"
+              class="border-b border-gray-200 flex flex-wrap gap-2"
+              role="tablist"
+              aria-label="Observation methodologies"
             >
-              <div
-                class="bg-gray-100 aspect-[3/4] max-w-sm mx-auto w-full flex items-center justify-center border border-gray-200 rounded-sm"
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-abc"
+                onclick="switchTab('abc')"
+                id="tab-abc"
+                class="method-tab border-b-2 border-[#0038cc] text-[#0038cc] px-4 py-3 text-xs md:text-sm font-mono font-semibold uppercase tracking-wider transition-colors focus-ring-accent"
               >
-                <span class="text-gray-400 font-mono text-sm md:text-base"
-                  >[ABC Tool Mockup]</span
-                >
-              </div>
-              <div class="space-y-4">
-                <h3 class="text-lg md:text-xl font-bold text-black">
-                  Antecedent Behavior Consequence (ABC) Tool
-                </h3>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
-                  Designed to allow users to quickly record the antecedents,
-                  behaviors, and consequences observed during student
-                  interactions with just a few intuitive taps.
-                </p>
-                <ul
-                  class="text-xs md:text-sm space-y-1.5 font-mono text-gray-600 pt-2 border-t border-gray-200"
-                >
-                  <li>→ Real-time modular data entry</li>
-                  <li>→ Customizable tracking categories</li>
-                  <li>→ Built-in background time-stamping</li>
-                  <li>→ Multi-student simultaneous tracking</li>
-                </ul>
-              </div>
+                ABC Tool
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-frequency"
+                onclick="switchTab('frequency')"
+                id="tab-frequency"
+                class="method-tab border-b-2 border-transparent text-gray-500 hover:text-black px-4 py-3 text-xs md:text-sm font-mono font-semibold uppercase tracking-wider transition-colors focus-ring-accent"
+              >
+                Frequency Tool
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-narrative"
+                onclick="switchTab('narrative')"
+                id="tab-narrative"
+                class="method-tab border-b-2 border-transparent text-gray-500 hover:text-black px-4 py-3 text-xs md:text-sm font-mono font-semibold uppercase tracking-wider transition-colors focus-ring-accent"
+              >
+                Narrative Tool
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-interval"
+                onclick="switchTab('interval')"
+                id="tab-interval"
+                class="method-tab border-b-2 border-transparent text-gray-500 hover:text-black px-4 py-3 text-xs md:text-sm font-mono font-semibold uppercase tracking-wider transition-colors focus-ring-accent"
+              >
+                Interval Tool
+              </button>
             </div>
 
-            <!-- Tool 2: Frequency (Hidden by Default) -->
-            <div
-              id="panel-frequency"
-              class="tab-panel hidden grid-cols-1 md:grid-cols-2 gap-12 items-center"
-            >
+            <!-- Tab Panels Container -->
+            <div class="bg-gray-50 border border-t-0 border-[#141413] p-6 md:p-10">
+              <!-- Tool 1: ABC (Visible by Default) -->
               <div
-                class="bg-gray-100 aspect-[3/4] max-w-sm mx-auto w-full flex items-center justify-center border border-gray-200 rounded-sm"
+                id="panel-abc"
+                role="tabpanel"
+                aria-labelledby="tab-abc"
+                class="tab-panel grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center"
               >
-                <span class="text-gray-400 font-mono text-sm md:text-base"
-                  >[Frequency Tool Mockup]</span
+                <div
+                  class="bg-white aspect-[3/4] max-w-sm mx-auto w-full flex items-center justify-center border border-[#141413] p-4"
                 >
+                  <span class="text-gray-500 font-mono text-xs md:text-sm"
+                    >[ABC Tool Mockup]</span
+                  >
+                </div>
+                <div class="space-y-4">
+                  <h3 class="text-lg md:text-xl text-black">
+                    Antecedent Behavior Consequence (ABC) Tool
+                  </h3>
+                  <p class="text-gray-700 leading-relaxed">
+                    Designed to allow users to quickly record the antecedents,
+                    behaviors, and consequences observed during student
+                    interactions with just a few intuitive taps.
+                  </p>
+                  <ul
+                    class="text-xs md:text-sm space-y-1.5 font-mono text-gray-700 pt-3 border-t border-gray-200"
+                  >
+                    <li>&rarr; Real-time modular data entry</li>
+                    <li>&rarr; Customizable tracking categories</li>
+                    <li>&rarr; Built-in background time-stamping</li>
+                    <li>&rarr; Multi-student simultaneous tracking</li>
+                  </ul>
+                </div>
               </div>
-              <div class="space-y-4">
-                <h3 class="text-lg md:text-xl font-bold text-black">
-                  Frequency Observation Tool
-                </h3>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
-                  Allows specialist observers to track precisely how often
-                  explicit, targeted student behaviors manifest natively within
-                  class workflows.
-                </p>
-                <ul
-                  class="text-xs md:text-sm space-y-1.5 font-mono text-gray-600 pt-2 border-t border-gray-200"
-                >
-                  <li>→ Fast counter click-triggers</li>
-                  <li>→ Automatic time-stamped entries</li>
-                  <li>→ Synchronized multi-student logging</li>
-                </ul>
-              </div>
-            </div>
 
-            <!-- Tool 3: Narrative (Hidden by Default) -->
-            <div
-              id="panel-narrative"
-              class="tab-panel hidden grid-cols-1 md:grid-cols-2 gap-12 items-center"
-            >
+              <!-- Tool 2: Frequency (Hidden by Default) -->
               <div
-                class="bg-gray-100 aspect-[3/4] max-w-sm mx-auto w-full flex items-center justify-center border border-gray-200 rounded-sm"
+                id="panel-frequency"
+                role="tabpanel"
+                aria-labelledby="tab-frequency"
+                class="tab-panel hidden grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center"
               >
-                <span class="text-gray-400 font-mono text-sm md:text-base"
-                  >[Narrative Tool Mockup]</span
+                <div
+                  class="bg-white aspect-[3/4] max-w-sm mx-auto w-full flex items-center justify-center border border-[#141413] p-4"
                 >
+                  <span class="text-gray-500 font-mono text-xs md:text-sm"
+                    >[Frequency Tool Mockup]</span
+                  >
+                </div>
+                <div class="space-y-4">
+                  <h3 class="text-lg md:text-xl text-black">
+                    Frequency Observation Tool
+                  </h3>
+                  <p class="text-gray-700 leading-relaxed">
+                    Allows specialist observers to track precisely how often
+                    explicit, targeted student behaviors manifest natively
+                    within class workflows.
+                  </p>
+                  <ul
+                    class="text-xs md:text-sm space-y-1.5 font-mono text-gray-700 pt-3 border-t border-gray-200"
+                  >
+                    <li>&rarr; Fast counter click-triggers</li>
+                    <li>&rarr; Automatic time-stamped entries</li>
+                    <li>&rarr; Synchronized multi-student logging</li>
+                  </ul>
+                </div>
               </div>
-              <div class="space-y-4">
-                <h3 class="text-lg md:text-xl font-bold text-black">
-                  Narrative Observation Tool
-                </h3>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
-                  Built for rapid, open-ended context input. Streamlines
-                  rigorous note-taking protocols while organizing raw data
-                  fields chronologically on the fly.
-                </p>
-                <ul
-                  class="text-xs md:text-sm space-y-1.5 font-mono text-gray-600 pt-2 border-t border-gray-200"
-                >
-                  <li>→ Clean text-editor hierarchy</li>
-                  <li>→ Organizes entries by student/session</li>
-                  <li>→ One-click session report exports</li>
-                </ul>
-              </div>
-            </div>
 
-            <!-- Tool 4: Interval (Hidden by Default) -->
-            <div
-              id="panel-interval"
-              class="tab-panel hidden grid-cols-1 md:grid-cols-2 gap-12 items-center"
-            >
+              <!-- Tool 3: Narrative (Hidden by Default) -->
               <div
-                class="bg-gray-100 aspect-[3/4] max-w-sm mx-auto w-full flex items-center justify-center border border-gray-200 rounded-sm"
+                id="panel-narrative"
+                role="tabpanel"
+                aria-labelledby="tab-narrative"
+                class="tab-panel hidden grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center"
               >
-                <span class="text-gray-400 font-mono text-sm md:text-base"
-                  >[Interval Tool Mockup]</span
+                <div
+                  class="bg-white aspect-[3/4] max-w-sm mx-auto w-full flex items-center justify-center border border-[#141413] p-4"
                 >
+                  <span class="text-gray-500 font-mono text-xs md:text-sm"
+                    >[Narrative Tool Mockup]</span
+                  >
+                </div>
+                <div class="space-y-4">
+                  <h3 class="text-lg md:text-xl text-black">
+                    Narrative Observation Tool
+                  </h3>
+                  <p class="text-gray-700 leading-relaxed">
+                    Built for rapid, open-ended context input. Streamlines
+                    rigorous note-taking protocols while organizing raw data
+                    fields chronologically on the fly.
+                  </p>
+                  <ul
+                    class="text-xs md:text-sm space-y-1.5 font-mono text-gray-700 pt-3 border-t border-gray-200"
+                  >
+                    <li>&rarr; Clean text-editor hierarchy</li>
+                    <li>&rarr; Organizes entries by student/session</li>
+                    <li>&rarr; One-click session report exports</li>
+                  </ul>
+                </div>
               </div>
-              <div class="space-y-4">
-                <h3 class="text-lg md:text-xl font-bold text-black">
-                  Interval Observation Tool
-                </h3>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
-                  Prompts specialists at pre-configured, structured intervals to
-                  instantly validate if targeted observation triggers are
-                  actively taking place.
-                </p>
-                <ul
-                  class="text-xs md:text-sm space-y-1.5 font-mono text-gray-600 pt-2 border-t border-gray-200"
+
+              <!-- Tool 4: Interval (Hidden by Default) -->
+              <div
+                id="panel-interval"
+                role="tabpanel"
+                aria-labelledby="tab-interval"
+                class="tab-panel hidden grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center"
+              >
+                <div
+                  class="bg-white aspect-[3/4] max-w-sm mx-auto w-full flex items-center justify-center border border-[#141413] p-4"
                 >
-                  <li>→ Built-in real-time interval alerts</li>
-                  <li>→ High-fidelity macro entry panels</li>
-                  <li>→ Multi-behavior simultaneous tracking</li>
-                </ul>
+                  <span class="text-gray-500 font-mono text-xs md:text-sm"
+                    >[Interval Tool Mockup]</span
+                  >
+                </div>
+                <div class="space-y-4">
+                  <h3 class="text-lg md:text-xl text-black">
+                    Interval Observation Tool
+                  </h3>
+                  <p class="text-gray-700 leading-relaxed">
+                    Prompts specialists at pre-configured, structured intervals
+                    to instantly validate if targeted observation triggers are
+                    actively taking place.
+                  </p>
+                  <ul
+                    class="text-xs md:text-sm space-y-1.5 font-mono text-gray-700 pt-3 border-t border-gray-200"
+                  >
+                    <li>&rarr; Built-in real-time interval alerts</li>
+                    <li>&rarr; High-fidelity macro entry panels</li>
+                    <li>&rarr; Multi-behavior simultaneous tracking</li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
         </section>
 
         <!-- Overview Matrix: Uses, Limitations, Competition -->
-        <section class="space-y-12 border-t border-gray-200 pt-16">
+        <section
+          class="space-y-10 section-block"
+          aria-labelledby="market-heading"
+        >
           <div>
-            <h2 class="text-xl md:text-2xl font-bold tracking-tight text-black">
-              Overview & Market Fit
+            <h2 id="market-heading" class="section-title">
+              Overview &amp; Market Fit
             </h2>
           </div>
 
           <!-- Uses -->
           <div>
-            <h3 class="text-base font-bold text-black mb-4">Core Uses</h3>
+            <h3 class="section-eyebrow mb-4">Core Uses</h3>
             <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
-              <div
-                class="bg-gray-50 border border-gray-200 p-4 text-center rounded-sm"
-              >
-                <p class="font-bold text-sm md:text-base mb-1 text-black">
+              <div class="bg-gray-50 border border-gray-200 p-4 text-center">
+                <span class="block font-mono font-semibold text-sm mb-1 text-black">
                   Data Analysis
-                </p>
-                <p class="text-xs md:text-sm text-gray-600">
+                </span>
+                <span class="block text-xs text-gray-600 leading-relaxed">
                   Systematic observational analysis
-                </p>
+                </span>
               </div>
-              <div
-                class="bg-gray-50 border border-gray-200 p-4 text-center rounded-sm"
-              >
-                <p class="font-bold text-sm md:text-base mb-1 text-black">
+              <div class="bg-gray-50 border border-gray-200 p-4 text-center">
+                <span class="block font-mono font-semibold text-sm mb-1 text-black">
                   Quantify Behavior
-                </p>
-                <p class="text-xs md:text-sm text-gray-600">
+                </span>
+                <span class="block text-xs text-gray-600 leading-relaxed">
                   Track compliance and engagement
-                </p>
+                </span>
               </div>
-              <div
-                class="bg-gray-50 border border-gray-200 p-4 text-center rounded-sm"
-              >
-                <p class="font-bold text-sm md:text-base mb-1 text-black">
+              <div class="bg-gray-50 border border-gray-200 p-4 text-center">
+                <span class="block font-mono font-semibold text-sm mb-1 text-black">
                   Gather Evidence
-                </p>
-                <p class="text-xs md:text-sm text-gray-600">
+                </span>
+                <span class="block text-xs text-gray-600 leading-relaxed">
                   Identify disorder triggers
-                </p>
+                </span>
               </div>
-              <div
-                class="bg-gray-50 border border-gray-200 p-4 text-center rounded-sm"
-              >
-                <p class="font-bold text-sm md:text-base mb-1 text-black">
+              <div class="bg-gray-50 border border-gray-200 p-4 text-center">
+                <span class="block font-mono font-semibold text-sm mb-1 text-black">
                   Train Observers
-                </p>
-                <p class="text-xs md:text-sm text-gray-600">
+                </span>
+                <span class="block text-xs text-gray-600 leading-relaxed">
                   Familiarity with coding systems
-                </p>
+                </span>
               </div>
-              <div
-                class="bg-gray-50 border border-gray-200 p-4 text-center rounded-sm"
-              >
-                <p class="font-bold text-sm md:text-base mb-1 text-black">
+              <div class="bg-gray-50 border border-gray-200 p-4 text-center">
+                <span class="block font-mono font-semibold text-sm mb-1 text-black">
                   Norming
-                </p>
-                <p class="text-xs md:text-sm text-gray-600">
+                </span>
+                <span class="block text-xs text-gray-600 leading-relaxed">
                   Develop local norms for districts
-                </p>
+                </span>
               </div>
             </div>
           </div>
 
           <!-- Limitations & Competition (Unboxed Accordion Line Item) -->
-          <details
-            class="group border-t border-b border-gray-200 py-4 transition-all"
-          >
+          <details class="group border-t border-b border-gray-200 py-4">
             <summary
-              class="flex justify-between items-center cursor-pointer list-none text-black hover:text-gray-600 focus-ring-accent rounded-sm font-bold text-sm md:text-base"
+              class="flex justify-between items-center cursor-pointer list-none font-mono font-semibold text-sm md:text-base text-black group-hover:text-[#0038cc] transition-colors focus-ring-accent"
             >
-              <span>View Method Limitations & Competitive Benchmarking</span>
+              <span>View Method Limitations &amp; Competitive Benchmarking</span>
               <span
-                class="text-xs md:text-sm font-mono text-gray-400 group-open:rotate-180 transition-transform"
+                class="text-xs md:text-sm font-mono text-gray-500 group-open:rotate-180 transition-transform"
+                aria-hidden="true"
                 >&darr;</span
               >
             </summary>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-6 mt-4">
               <div class="space-y-4">
-                <h3 class="text-base font-bold text-black">
+                <h3 class="text-base md:text-lg text-black">
                   Method Limitations
                 </h3>
-                <div class="space-y-3 text-sm md:text-base text-gray-600">
+                <div class="space-y-3 text-sm md:text-base text-gray-700">
                   <div>
-                    <p class="font-bold text-black">Observer Competency</p>
-                    <p>
+                    <span class="block font-semibold text-black"
+                      >Observer Competency</span
+                    >
+                    <span class="block leading-relaxed">
                       Requires proper training in coding systems to execute
                       effectively.
-                    </p>
+                    </span>
                   </div>
                   <div>
-                    <p class="font-bold text-black">Limited Variables</p>
-                    <p>
+                    <span class="block font-semibold text-black"
+                      >Limited Variables</span
+                    >
+                    <span class="block leading-relaxed">
                       Impossible to capture every behavioral interaction
                       variable simultaneously.
-                    </p>
+                    </span>
                   </div>
                   <div>
-                    <p class="font-bold text-black">Limited Data Volume</p>
-                    <p>
+                    <span class="block font-semibold text-black"
+                      >Limited Data Volume</span
+                    >
+                    <span class="block leading-relaxed">
                       Short sample windows require cautious statistical analysis
                       during conclusions.
-                    </p>
+                    </span>
                   </div>
                 </div>
               </div>
 
               <div class="space-y-4">
-                <h3 class="text-base font-bold text-black">
+                <h3 class="text-base md:text-lg text-black">
                   Competitive Benchmarking
                 </h3>
-                <div class="space-y-3 text-sm md:text-base text-gray-600">
+                <div class="space-y-3 text-sm md:text-base text-gray-700">
                   <div>
-                    <p class="font-bold text-black">BehaviorSnap</p>
-                    <p>
+                    <span class="block font-semibold text-black"
+                      >BehaviorSnap</span
+                    >
+                    <span class="block leading-relaxed">
                       Popular and long-standing iOS exclusive, but outdated with
                       poor UX and no clear research base.
-                    </p>
+                    </span>
                   </div>
                   <div>
-                    <p class="font-bold text-black">
-                      Behavior Observation Made Easy
-                    </p>
-                    <p>
+                    <span class="block font-semibold text-black"
+                      >Behavior Observation Made Easy</span
+                    >
+                    <span class="block leading-relaxed">
                       Multi-platform with comprehensive methods, but limited in
                       advanced AI reporting features.
-                    </p>
+                    </span>
                   </div>
                 </div>
               </div>
@@ -731,85 +768,90 @@
         </section>
 
         <!-- Measurable Impact Banner -->
-        <section class="border-t border-b border-gray-200 py-12">
-          <div class="max-w-3xl">
-            <h2
-              class="text-xl md:text-2xl font-bold tracking-tight text-black mb-3"
-            >
-              Measurable Impact
-            </h2>
-            <div class="border-l-2 border-black pl-4 py-1 mb-3">
-              <p
-                class="text-2xl md:text-4xl font-bold text-black tracking-tight font-mono"
+        <section
+          class="section-block"
+          aria-labelledby="impact-heading"
+        >
+          <div class="max-w-3xl space-y-4">
+            <h2 id="impact-heading" class="section-title">Measurable Impact</h2>
+            <div class="outcome-border-accent pl-4 py-1">
+              <span
+                class="block text-2xl md:text-4xl font-semibold text-accent tracking-tight font-mono"
               >
                 20% Efficiency Increase
-              </p>
+              </span>
             </div>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+            <p class="text-gray-700 leading-relaxed">
               Achieved through streamlined, modern UI workflows and frictionless
               data discovery components.
             </p>
           </div>
         </section>
 
-        <!-- Key Takeaways, Future Development & Call to Action -->
+        <!-- Lessons Learned & Future Development -->
         <section
-          class="border-t border-gray-200 pt-16 grid grid-cols-1 md:grid-cols-3 gap-12 items-start"
+          class="section-block"
+          aria-labelledby="takeaways-heading"
         >
-          <div class="space-y-6">
-            <div>
-              <h2 class="text-lg font-bold text-black mb-1">Lessons Learned</h2>
-              <h3 class="text-base font-semibold text-gray-800 mb-1">
+          <h2 id="takeaways-heading" class="section-title mb-6">
+            Key Takeaways &amp; Next Steps
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-gray-50 border border-gray-200 p-6 md:p-8 space-y-2">
+              <span class="section-eyebrow mb-0 block">Lessons Learned</span>
+              <h3 class="text-lg md:text-xl text-black">
                 Translating Complex Needs
               </h3>
-              <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+              <p class="text-gray-700 leading-relaxed">
                 Sharpened micro-interaction design and technical component
                 skills. Learned to translate complex behavioral workflows into
                 usable interfaces while navigating real-time data entry
                 challenges.
               </p>
             </div>
-            <div>
-              <h2 class="text-lg font-bold text-black mb-1">
-                Future Development
-              </h2>
-              <h3 class="text-base font-semibold text-gray-800 mb-1">
-                Flexible Frameworks
-              </h3>
-              <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+
+            <div class="bg-gray-50 border border-gray-200 p-6 md:p-8 space-y-2">
+              <span class="section-eyebrow mb-0 block">Future Development</span>
+              <h3 class="text-lg md:text-xl text-black">Flexible Frameworks</h3>
+              <p class="text-gray-700 leading-relaxed">
                 Future iterations will allow practitioners to toggle between
                 custom coding systems, expanding observation scopes beyond
                 simple quantification to deeper behavioral analysis.
               </p>
             </div>
           </div>
+        </section>
 
+        <!-- FINAL CTA CONTACT BANNER -->
+        <section aria-labelledby="cta-heading">
           <div
-            class="md:col-span-2 flex flex-col justify-between items-start bg-gray-50 border border-gray-200 p-8 rounded-sm"
+            class="cta-banner flex flex-col md:flex-row justify-between items-start md:items-center gap-6"
           >
-            <div>
+            <div class="space-y-2.5 max-w-xl">
+              <p class="section-eyebrow mb-0">
+                Available for short-term projects
+              </p>
               <h2
-                class="text-xl md:text-2xl font-bold tracking-tight text-black mb-2"
+                id="cta-heading"
+                class="text-xl md:text-2xl tracking-tight text-black"
               >
-                Need a
-                <span class="italic font-serif font-normal text-gray-700"
-                  >prototype</span
-                >
-                brought to life?
+                Need a <span class="heading-underline">prototype</span> brought
+                to life?
               </h2>
-              <p
-                class="text-base md:text-lg text-gray-700 leading-relaxed max-w-md"
-              >
+              <p class="text-gray-700 leading-relaxed">
                 I build responsive design systems in Figma and write the clean,
                 custom frontend code or H5P files required to run them perfectly
                 inside your web ecosystem.
               </p>
             </div>
+
             <a
               href="hit-me-up.html"
-              class="btn-primary focus-ring-accent inline-block mt-6"
+              class="btn-primary focus-ring-accent inline-flex items-center space-x-2 shrink-0"
             >
-              Hit Me Up
+              <span>Hit Me Up</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </section>
@@ -829,11 +871,12 @@
           panel.classList.remove("grid");
         });
 
-        // Reset all tab button styles
+        // Reset all tab button styles & ARIA states
         const tabs = document.querySelectorAll(".method-tab");
         tabs.forEach((tab) => {
-          tab.classList.remove("border-black", "text-black");
-          tab.classList.add("border-transparent", "text-gray-400");
+          tab.classList.remove("border-[#0038cc]", "text-[#0038cc]");
+          tab.classList.add("border-transparent", "text-gray-500");
+          tab.setAttribute("aria-selected", "false");
         });
 
         // Show selected panel
@@ -843,8 +886,9 @@
 
         // Highlight selected tab button
         const activeTab = document.getElementById(`tab-${tabId}`);
-        activeTab.classList.add("border-black", "text-black");
-        activeTab.classList.remove("border-transparent", "text-gray-400");
+        activeTab.classList.add("border-[#0038cc]", "text-[#0038cc]");
+        activeTab.classList.remove("border-transparent", "text-gray-500");
+        activeTab.setAttribute("aria-selected", "true");
       }
     </script>
   </body>

@@ -1,145 +1,235 @@
 /* ==========================================================================
-   LEON HAYES PORTFOLIO DESIGN SYSTEM & GLOBAL STYLESHEET
-   Aesthetic: Modern Brutalist (High Contrast, Clean Grid, Monospace Accents)
+   LEON HAYES PORTFOLIO — HIGH-READABILITY LOWBROW (PURE WHITE + COBALT)
+   Fonts: IBM Plex Mono (Display/UI) + IBM Plex Sans (Body)
+   Palette: Pure White + Carbon Ink + Blueprint Cobalt (WCAG 2.1 AA / AAA)
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
 /* --------------------------------------------------------------------------
-   1. COLOR TOKENS & ACCESSIBILITY (WCAG 2.1 AA COMPLIANT)
+   1. DESIGN TOKENS (WCAG 2.1 AA / AAA VERIFIED)
    -------------------------------------------------------------------------- */
 :root {
-  /* Neutral Palette */
-  --color-bg: #ffffff;
-  --color-bg-subtle: #f9fafb; /* gray-50 */
-  --color-surface: #f3f4f6; /* gray-100 */
-  --color-border: #e5e7eb; /* gray-200 */
-  --color-border-dark: #000000;
+  --color-bg: #ffffff;          /* Pure white canvas */
+  --color-bg-subtle: #f5f5f3;   /* Light neutral tint for recessed panels */
+  --color-card: #ffffff;        /* Pure white project cards */
+  --color-surface: #ecece8;     /* Surface tint */
+  --color-border: #141413;      /* Crisp ink rules */
+  --color-border-muted: #d4d4d0;
 
-  --color-text-primary: #000000;
-  --color-text-secondary: #374151; /* gray-700 */
-  --color-text-muted: #6b7280; /* gray-500 */
+  --color-text-primary: #141413;   /* 18.6:1 on white */
+  --color-text-secondary: #373735; /* 11.8:1 on white */
+  --color-text-muted: #595955;     /* 7.1:1 on white */
 
-  /* Brand / Accent Tokens (Emerald Palette) */
-  /* Note: #059669 (Emerald-600) guarantees a minimum 4.5:1 contrast ratio against white/gray-50 */
-  --color-accent: #059669;
-  --color-accent-hover: #047857; /* Emerald-700 */
-  --color-accent-light: #ecfdf5; /* Emerald-50 */
-  --color-accent-pulse: #10b981; /* Emerald-500 for active UI indicators */
+  /* Blueprint Cobalt (9.2:1 on white) */
+  --color-accent: #0038cc;
+  --color-accent-hover: #002699;
+  --color-accent-light: #eef3ff;
+
+  --font-display: "IBM Plex Mono", ui-monospace, monospace;
+  --font-body: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
 }
 
 /* --------------------------------------------------------------------------
-   2. CORE TYPOGRAPHY & SMOOTH SCROLLING
+   2. CORE TYPOGRAPHY & BASE
    -------------------------------------------------------------------------- */
 html {
   scroll-behavior: smooth;
-}
-
-body {
-  font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background-color: var(--color-bg);
-  color: var(--color-text-primary);
 }
 
-/* Monospace Utility Overrides */
+body,
+body.bg-white {
+  font-family: var(--font-body);
+  background-color: var(--color-bg) !important;
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4,
 .font-mono {
-  font-family:
-    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
-    "Courier New", monospace;
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600 !important;
+}
+
+/* Clean cobalt underline for emphasized words inside headings */
+.heading-underline,
+h1 .font-serif,
+h2 .font-serif,
+h3 .font-serif,
+h1 .italic,
+h2 .italic,
+h3 .italic {
+  font-family: var(--font-display) !important;
+  font-style: normal !important;
+  font-weight: inherit !important;
+  color: var(--color-text-primary) !important;
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.18em;
+}
+
+/* Keep prose italics in IBM Plex Sans */
+p em,
+p i,
+.font-serif {
+  font-family: var(--font-body);
+  font-style: italic;
+}
+
+/* Slightly decreased body paragraph scale */
+main p:not(.section-eyebrow) {
+  font-size: 0.9375rem !important; /* 15px */
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  main p:not(.section-eyebrow) {
+    font-size: 1rem !important; /* 16px */
+  }
+}
+
+/* Harmonize Tailwind utility colors & flatten soft SaaS chrome */
+.text-gray-700 {
+  color: var(--color-text-secondary) !important;
+}
+
+.text-gray-500 {
+  color: var(--color-text-muted) !important;
+}
+
+.bg-gray-50 {
+  background-color: var(--color-bg-subtle) !important;
+}
+
+.border-gray-200 {
+  border-color: var(--color-border-muted) !important;
+}
+
+.rounded-sm {
+  border-radius: 0 !important;
+}
+
+.shadow-sm {
+  box-shadow: none !important;
 }
 
 /* --------------------------------------------------------------------------
-   3. STANDARDIZED HEADING SYSTEM
+   3. STANDARDIZED HEADING SYSTEM & SECTIONS
    -------------------------------------------------------------------------- */
-/* Dual-Layer Eyebrow Label (Mono category indicator) */
 .section-eyebrow {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.75rem; /* 12px */
-  line-height: 1rem;
-  font-weight: 400;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  line-height: 1.1rem;
+  font-weight: 600 !important;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.08em;
   color: var(--color-text-muted);
   margin-bottom: 0.5rem;
 }
 
 @media (min-width: 768px) {
   .section-eyebrow {
-    font-size: 0.875rem; /* 14px */
-    line-height: 1.25rem;
+    font-size: 0.8125rem;
   }
 }
 
-/* Section Title (Primary H2) */
 .section-title {
-  font-size: 1.25rem; /* 20px */
-  line-height: 1.75rem;
-  font-weight: 700;
-  letter-spacing: -0.025em;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.85rem;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em;
   color: var(--color-text-primary);
 }
 
 @media (min-width: 768px) {
   .section-title {
-    font-size: 1.5rem; /* 24px */
-    line-height: 2rem;
+    font-size: 1.75rem;
+    line-height: 2.25rem;
   }
 }
 
-/* Section Container Rule (Standardized 64px top padding & border divider) */
 .section-block {
   border-top: 1px solid var(--color-border);
-  padding-top: 4rem; /* pt-16 */
+  padding-top: 3.5rem;
 }
 
 /* --------------------------------------------------------------------------
-   4. METADATA PILLS & BADGES (UNIFIED COMPONENT STYLING)
+   4. PROJECT CARDS & CTA BANNER
+   -------------------------------------------------------------------------- */
+#work article,
+.project-card {
+  background-color: var(--color-card);
+  border: 1.5px solid var(--color-border);
+  padding: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  #work article,
+  .project-card {
+    padding: 1.75rem;
+  }
+}
+
+.cta-banner {
+  background-color: transparent;
+  border-top: 1px solid var(--color-border);
+  padding-top: 2.5rem;
+  padding-bottom: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   5. METADATA TAGS (SHARP STAMP STYLE)
    -------------------------------------------------------------------------- */
 .card-tag {
   display: inline-block;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.75rem; /* 12px */
+  font-family: var(--font-display);
+  font-size: 0.75rem;
   line-height: 1rem;
+  font-weight: 500;
   color: var(--color-text-primary);
-  background-color: var(--color-surface);
+  background-color: transparent;
   border: 1px solid var(--color-border);
-  padding: 0.25rem 0.625rem;
-  border-radius: 0.125rem; /* rounded-sm */
+  padding: 0.2rem 0.55rem;
+  border-radius: 0;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
 }
 
-/* Active / Featured Variant */
 .card-tag-accent {
   background-color: var(--color-accent-light);
   border-color: var(--color-accent);
-  color: var(--color-accent-hover);
-  font-weight: 600;
+  color: var(--color-accent);
 }
 
 /* --------------------------------------------------------------------------
-   5. BRAND ACCENT & OUTCOME STYLING
+   6. ACCENTS & WCAG KEYBOARD FOCUS
    -------------------------------------------------------------------------- */
-/* High-contrast emerald text for key outcomes and metrics */
 .text-accent {
   color: var(--color-accent);
 }
 
-/* Accent callout left-border line for case study metrics */
 .outcome-border-accent {
   border-left: 2px solid var(--color-accent);
 }
 
-/* Focus state rings for WCAG 2.1 AA interactive controls (Keyboard-only) */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
 .focus-ring-accent:focus-visible {
-  outline: 2px solid transparent;
-  outline-offset: 2px;
-  box-shadow:
-    0 0 0 2px #ffffff,
-    0 0 0 4px var(--color-accent);
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
 }
 
 /* --------------------------------------------------------------------------
-   6. CUSTOM ACCORDION STYLES
+   7. ACCORDION & BUTTONS
    -------------------------------------------------------------------------- */
 details summary::-webkit-details-marker {
   display: none;
@@ -149,21 +239,45 @@ details summary {
   list-style: none;
 }
 
-/* --------------------------------------------------------------------------
-   7. CUSTOM BUTTON STYLES
-   -------------------------------------------------------------------------- */
-
 .btn-primary {
   display: inline-block;
-  background-color: #000000;
+  font-family: var(--font-display);
+  background-color: var(--color-text-primary);
   color: #ffffff;
-  padding: 0.875rem 1.75rem; /* px-7 py-3.5 */
-  font-size: 1rem; /* text-base */
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
   font-weight: 500;
-  border-radius: 0.125rem; /* rounded-sm */
-  transition: background-color 150ms ease-in-out;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 2px solid var(--color-text-primary);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 0 var(--color-accent);
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
 }
 
-.btn-primary:hover {
-  background-color: #1f2937; /* gray-800 */
+.btn-primary:hover,
+.group:hover .btn-primary {
+  background-color: var(--color-accent);
+  border-color: var(--color-text-primary);
+  color: #ffffff;
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 0 var(--color-text-primary);
+}
+
+.btn-primary:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 0 var(--color-text-primary);
+}
+
+/* --------------------------------------------------------------------------
+   8. REDUCED MOTION (WCAG 2.1)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

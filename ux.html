@@ -22,139 +22,132 @@
 
     <!-- Main Container Constrained to Max 1200px -->
     <div class="max-w-[1200px] mx-auto px-4 md:px-8 py-4 md:py-8">
-      <!-- Hero Section -->
-      <section class="mb-16 max-w-3xl">
-        <h1
-          class="text-3xl md:text-5xl font-bold tracking-tight mb-4 leading-tight text-black"
-        >
-          I design and prototype
-          <span class="italic font-serif font-normal text-gray-700"
-            >inclusive</span
-          >
-          digital products
-        </h1>
+      <main class="w-full space-y-20">
+        <!-- Hero Section -->
+        <section class="max-w-3xl space-y-6" aria-label="UX Work Intro">
+          <div class="space-y-4">
+            <h1
+              class="text-3xl md:text-5xl tracking-tight leading-tight text-black"
+            >
+              I design and prototype
+              <span class="heading-underline">inclusive</span>
+              digital products
+            </h1>
 
-        <p class="text-base md:text-lg text-gray-700 mb-8 leading-relaxed">
-          User experiences that perform
-        </p>
+            <p class="text-gray-700 leading-relaxed">
+              User experiences that perform
+            </p>
+          </div>
 
-        <!-- Action & Availability Cluster -->
+          <!-- Action & Availability Cluster -->
           <div class="flex flex-wrap items-center gap-4 pt-2">
             <a href="hit-me-up.html" class="btn-primary focus-ring-accent">
               Hit Me Up &rarr;
             </a>
 
-            <div class="flex items-center space-x-2">
-              <span
-                class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shrink-0"
-              ></span>
-              <span
-                class="text-xs md:text-sm font-mono text-gray-700 uppercase tracking-wider"
-              >
-                Available for short-term contract work
-              </span>
-            </div>
+            <span class="section-eyebrow mb-0">
+              Available for short-term contract work
+            </span>
           </div>
-      </section>
+        </section>
 
-      <!-- Main Content Area: 2-Column Secondary Projects Grid (Matched to index.html) -->
-      <main class="section-block">
-        <div class="max-w-2xl mb-12 space-y-2">
-          <h2 class="section-eyebrow">UX Projects</h2>
-          <p class="text-base md:text-lg text-gray-700 leading-relaxed">
-            Measurable outcomes. See how I turn complex problems into intuitive
-            experiences that drive results.
-          </p>
-        </div>
+        <!-- Main Content Area: 2-Column Projects Grid -->
+        <section class="section-block space-y-10" aria-labelledby="ux-heading">
+          <div class="max-w-2xl space-y-2">
+            <h2 id="ux-heading" class="section-title">UX Projects</h2>
+            <p class="text-gray-700 leading-relaxed">
+              Measurable outcomes. See how I turn complex problems into
+              intuitive experiences that drive results.
+            </p>
+          </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-          <!-- Project Card 1: BxObs Assessment Assistant -->
-          <article>
-            <a
-              href="bxobs-case-study.html"
-              class="group block h-full flex flex-col justify-between"
-            >
-              <div>
-                <img
-                  src="Images/BxObsThumbnail@3x.png"
-                  alt="BxObs Assessment Assistant preview"
-                  class="aspect-[4/3] w-full object-cover border border-gray-200 mb-6 transition-transform group-hover:scale-[0.99] rounded-sm"
-                />
-
-                <div class="flex flex-wrap gap-2 mb-4">
-                  <span class="card-tag">Figma Prototype</span>
-                  <span class="card-tag">Material Design 3</span>
-                </div>
-
-                <h3
-                  class="text-lg md:text-xl font-bold group-hover:text-gray-600 transition-colors mb-3 text-black"
-                >
-                  BxObs Assessment Assistant
-                </h3>
-
-                <p
-                  class="text-base md:text-lg text-gray-700 leading-relaxed mb-8"
-                >
-                  <strong>Observation tool</strong> for psychologists. Designed
-                  in collaboration with <strong>Cerebral Code</strong>. Built in
-                  Figma using Material Design 3.
-                </p>
-              </div>
-
-              <div class="mt-auto space-y-6">
-                <!-- Outcome Line -->
-                <div
-                  class="outcome-border-accent pl-3 py-0.5 flex items-start space-x-2"
-                >
-                  <p
-                    class="text-xs md:text-sm font-semibold text-black tracking-tight leading-snug"
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            <!-- Project Card 1: BxObs Assessment Assistant -->
+            <article class="h-full">
+              <a
+                href="bxobs-case-study.html"
+                class="group h-full flex flex-col justify-between focus-ring-accent"
+              >
+                <div>
+                  <div
+                    class="aspect-[4/3] w-full overflow-hidden border border-[#141413] bg-gray-50 mb-6"
                   >
-                    <span class="text-accent font-bold">20%</span> Efficiency
-                    Increase from Better Data Discovery
+                    <img
+                      src="Images/BxObsThumbnail@3x.png"
+                      alt="BxObs Assessment Assistant preview"
+                      class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                    />
+                  </div>
+
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="card-tag">Figma Prototype</span>
+                    <span class="card-tag card-tag-accent"
+                      >Material Design 3</span
+                    >
+                  </div>
+
+                  <h3
+                    class="text-lg md:text-xl text-black group-hover:text-[#0038cc] transition-colors mb-3"
+                  >
+                    BxObs Assessment Assistant
+                  </h3>
+
+                  <p class="text-gray-700 leading-relaxed mb-8">
+                    <strong class="text-black">Observation tool</strong> for
+                    psychologists. Designed in collaboration with
+                    <strong class="text-black">Cerebral Code</strong>. Built in
+                    Figma using Material Design 3.
                   </p>
                 </div>
 
-                <!-- Styled Button -->
-                <div>
-                  <span
-                    class="btn-primary group-hover:bg-gray-800 transition-colors"
-                  >
-                    View Case Study &rarr;
-                  </span>
-                </div>
-              </div>
-            </a>
-          </article>
+                <div class="mt-auto space-y-6">
+                  <!-- Outcome Line -->
+                  <div class="outcome-border-accent pl-3 py-0.5">
+                    <span
+                      class="block text-sm font-medium text-[#141413] leading-snug"
+                    >
+                      <span class="text-accent font-mono font-semibold"
+                        >20%</span
+                      >
+                      Efficiency Increase from Better Data Discovery
+                    </span>
+                  </div>
 
-          <!-- Project Card 2: Tiny Translator Placeholder -->
-          <article>
-            <a
-              href="#"
-              class="group block h-full flex flex-col justify-between"
-            >
+                  <!-- Styled Button -->
+                  <div>
+                    <span
+                      class="btn-primary group-hover:bg-[#0038cc] transition-colors"
+                    >
+                      View Case Study &rarr;
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <!-- Project Card 2: Tiny Translator Placeholder -->
+            <article class="h-full flex flex-col justify-between">
               <div>
                 <div
-                  class="aspect-[4/3] w-full bg-gray-100 border border-gray-200 mb-6 transition-transform group-hover:scale-[0.99] rounded-sm flex items-center justify-center p-6 text-center"
+                  class="aspect-[4/3] w-full bg-gray-50 border border-[#141413] mb-6 flex items-center justify-center p-6 text-center"
                 >
-                  <span class="text-xs font-mono text-gray-400"
+                  <span class="text-xs font-mono text-gray-500"
                     >[Tiny Translator Thumbnail Placeholder]</span
                   >
                 </div>
 
                 <div class="flex flex-wrap gap-2 mb-4">
                   <span class="card-tag">Figma Prototype</span>
-                  <span class="card-tag">EdTech Accessibility</span>
+                  <span class="card-tag card-tag-accent"
+                    >EdTech Accessibility</span
+                  >
                 </div>
 
-                <h3
-                  class="text-lg md:text-xl font-bold group-hover:text-gray-600 transition-colors mb-3 text-black"
-                >
+                <h3 class="text-lg md:text-xl text-black mb-3">
                   Tiny Translator
                 </h3>
 
-                <p
-                  class="text-base md:text-lg text-gray-700 leading-relaxed mb-8"
-                >
+                <p class="text-gray-700 leading-relaxed mb-8">
                   Translation tool for students, families, and teachers.
                   Designed in Figma.
                 </p>
@@ -162,66 +155,31 @@
 
               <div class="mt-auto space-y-6">
                 <!-- Outcome Line -->
-                <div
-                  class="outcome-border-accent pl-3 py-0.5 flex items-start space-x-2"
-                >
-                  <p
-                    class="text-xs md:text-sm font-semibold text-black tracking-tight leading-snug"
+                <div class="outcome-border-accent pl-3 py-0.5">
+                  <span
+                    class="block text-sm font-medium text-[#141413] leading-snug"
                   >
                     Increased user confidence in accessing academic content by
-                    <span class="text-accent font-bold">70%</span>.
-                  </p>
+                    <span class="text-accent font-mono font-semibold">70%</span
+                    >.
+                  </span>
                 </div>
 
-                <!-- Styled Button -->
+                <!-- Disabled / Coming Soon Indicator -->
                 <div>
                   <span
-                    class="btn-primary group-hover:bg-gray-800 transition-colors"
+                    class="inline-block border border-gray-300 bg-gray-50 text-gray-500 px-5 py-3 font-mono text-xs md:text-sm font-medium uppercase tracking-wider cursor-default"
                   >
-                    Case Study Coming Soon &rarr;
+                    Case Study Coming Soon
                   </span>
                 </div>
               </div>
-            </a>
-          </article>
-        </div>
+            </article>
+          </div>
+        </section>
       </main>
 
       <main-footer></main-footer>
     </div>
-
-    <!-- Mobile Navigation Logic -->
-    <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        const toggleBtn = document.getElementById("menu-toggle");
-        const mobileMenu = document.getElementById("mobile-menu");
-        const openIcon = document.getElementById("menu-open-icon");
-        const closeIcon = document.getElementById("menu-close-icon");
-
-        if (toggleBtn && mobileMenu) {
-          toggleBtn.addEventListener("click", () => {
-            const isExpanded =
-              toggleBtn.getAttribute("aria-expanded") === "true";
-            toggleBtn.setAttribute("aria-expanded", !isExpanded);
-            mobileMenu.classList.toggle("hidden");
-            openIcon.classList.toggle("hidden");
-            closeIcon.classList.toggle("hidden");
-          });
-
-          document.addEventListener("keydown", (e) => {
-            if (
-              e.key === "Escape" &&
-              toggleBtn.getAttribute("aria-expanded") === "true"
-            ) {
-              toggleBtn.setAttribute("aria-expanded", "false");
-              mobileMenu.classList.add("hidden");
-              openIcon.classList.remove("hidden");
-              closeIcon.classList.add("hidden");
-              toggleBtn.focus();
-            }
-          });
-        }
-      });
-    </script>
   </body>
 </html>

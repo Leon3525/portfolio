@@ -24,10 +24,10 @@
     <div class="max-w-[1200px] mx-auto px-4 md:px-8 py-4 md:py-8">
       <main class="w-full space-y-20">
         <!-- Hero Interactive Comparison Slider Section -->
-        <section aria-label="Interactive Project Preview Slider" class="mb-16">
+        <section aria-label="Interactive Project Preview Slider">
           <!-- Locked 16:9 Aspect Ratio Container -->
           <div
-            class="relative w-full aspect-[16/9] bg-gray-100 border border-gray-200 rounded-sm overflow-hidden select-none group shadow-sm"
+            class="relative w-full aspect-[16/9] bg-gray-100 border border-[#141413] overflow-hidden select-none group"
           >
             <!-- LAYER 2: AFTER IMAGE (Base / Underneath - Transformed State) -->
             <div
@@ -56,11 +56,11 @@
             <!-- SLIDER DIVIDER LINE & DRAG HANDLE (Starts at 0% - Far Left) -->
             <div
               id="slider-handle"
-              class="absolute top-0 bottom-0 w-0.5 bg-black pointer-events-none z-10"
+              class="absolute top-0 bottom-0 w-0.5 bg-[#141413] pointer-events-none z-10"
               style="left: 0%"
             >
               <div
-                class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-7 h-7 bg-black text-white rounded-full flex items-center justify-center shadow-md border-2 border-white text-[9px] font-mono"
+                class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-7 h-7 bg-[#141413] text-white rounded-full flex items-center justify-center border-2 border-white text-[9px] font-mono"
               >
                 &#10094;&#10095;
               </div>
@@ -82,18 +82,18 @@
 
           <!-- BOTTOM UTILITY ROW: INSTRUCTIONS (LEFT) & PAGINATED DOT INDICATOR (CENTERED) -->
           <div
-            class="grid grid-cols-3 items-center mt-3 px-1 text-xs md:text-sm text-gray-500 font-mono"
+            class="grid grid-cols-3 items-center mt-3 px-1 text-xs text-gray-500 font-mono"
           >
             <!-- Left Column: Keyboard & Mouse Instructions -->
             <div class="text-left">
               <span
                 >Drag slider or use
                 <kbd
-                  class="px-1.5 py-0.5 bg-gray-100 border border-gray-300 rounded text-[10px] md:text-xs text-gray-800 font-mono"
+                  class="px-1.5 py-0.5 bg-gray-50 border border-[#141413] text-[10px] md:text-xs text-[#141413] font-mono"
                   >&larr;</kbd
                 >
                 <kbd
-                  class="px-1.5 py-0.5 bg-gray-100 border border-gray-300 rounded text-[10px] md:text-xs text-gray-800 font-mono"
+                  class="px-1.5 py-0.5 bg-gray-50 border border-[#141413] text-[10px] md:text-xs text-[#141413] font-mono"
                   >&rarr;</kbd
                 >
                 keys</span
@@ -115,7 +115,7 @@
                 >
                 <span
                   id="dot-right"
-                  class="w-2 h-2 rounded-full bg-black transition-colors duration-150"
+                  class="w-2 h-2 rounded-full bg-[#141413] transition-colors duration-150"
                 ></span>
               </div>
             </div>
@@ -156,14 +156,14 @@
 
             // Active State Dot Toggle logic (Shifts focus indicator at halfway threshold)
             if (val > 50) {
-              dotLeft.classList.remove("bg-black");
+              dotLeft.classList.remove("bg-[#141413]");
               dotLeft.classList.add("bg-gray-300");
               dotRight.classList.remove("bg-gray-300");
-              dotRight.classList.add("bg-black");
+              dotRight.classList.add("bg-[#141413]");
             } else {
               dotLeft.classList.remove("bg-gray-300");
-              dotLeft.classList.add("bg-black");
-              dotRight.classList.remove("bg-black");
+              dotLeft.classList.add("bg-[#141413]");
+              dotRight.classList.remove("bg-[#141413]");
               dotRight.classList.add("bg-gray-300");
             }
 
@@ -174,28 +174,33 @@
           }
         </script>
 
-        <!-- Hero Video / Screen Recording Placeholder -->
-        <section aria-label="Project Preview Video">
-          <!-- Hero Title & Overview -->
-          <div class="mb-12 max-w-3xl">
-            <h1 class="text-3xl md:text-5xl font-bold tracking-tight mb-3">
-              Modular Course Component System
-            </h1>
-            <p
-              class="text-lg md:text-xl font-serif text-gray-700 tracking-tight italic"
+        <!-- Hero Title & Overview -->
+        <section aria-label="Project Overview">
+          <div class="mb-10 max-w-3xl space-y-3">
+            <div class="flex flex-wrap gap-2">
+              <span class="card-tag">2026</span>
+              <span class="card-tag">Design System</span>
+              <span class="card-tag card-tag-accent">WCAG 2.1 AA</span>
+              <span class="card-tag">Gamification</span>
+            </div>
+            <h1
+              class="text-3xl md:text-5xl tracking-tight leading-tight text-black"
             >
-              Enterprise LMS Component Architecture & Accessibility Framework
+              Zara's Interdisciplinary Adventure
+            </h1>
+            <p class="text-gray-700 leading-relaxed">
+              Modular Course Component System &amp; Accessibility Framework
             </p>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start mb-12">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 items-start">
             <!-- Context Overview -->
-            <div class="md:col-span-2 space-y-8 border border-gray-200 p-8">
+            <div
+              class="md:col-span-2 space-y-6 bg-white border border-[#141413] p-6 md:p-8"
+            >
               <div>
                 <h2 class="section-eyebrow mb-2">Overview</h2>
-                <p
-                  class="text-base md:text-lg text-gray-700 leading-relaxed mb-4"
-                >
+                <p class="text-gray-700 leading-relaxed">
                   The Interdisciplinary Studies Department at RMCAD needed an
                   accessible, unified component system to standardize
                   interactive course assets across its 6-course curriculum. To
@@ -207,48 +212,44 @@
                   Guidelines (WCAG 2.1 AA) across every module.
                 </p>
               </div>
-              <div>
-                <!-- Elevated CTAs -->
-                <div class="flex flex-wrap items-center gap-4">
-                  <a
-                    href="hit-me-up.html"
-                    class="btn-primary focus-ring-accent"
-                  >
-                    Hit Me Up &rarr;
-                  </a>
-                </div>
+              <div class="pt-1">
+                <a href="hit-me-up.html" class="btn-primary focus-ring-accent">
+                  Hit Me Up &rarr;
+                </a>
               </div>
             </div>
 
             <!-- Metadata Panel -->
-            <div class="bg-gray-50 border border-gray-200 p-8 space-y-6">
+            <div
+              class="bg-gray-50 border border-[#141413] p-6 md:p-8 space-y-5"
+            >
               <div>
                 <h3 class="section-eyebrow mb-1">Organization</h3>
-                <p class="text-sm md:text-base font-bold text-black">
+                <span class="block text-sm md:text-base font-medium text-black">
                   Rocky Mountain College of Art + Design
-                </p>
+                </span>
               </div>
               <div>
                 <h3 class="section-eyebrow mb-1">Role</h3>
-                <p class="text-sm md:text-base font-bold text-black">
+                <span class="block text-sm md:text-base font-medium text-black">
                   Instructional Content Developer
-                </p>
+                </span>
               </div>
               <div>
-                <h3 class="section-eyebrow mb-1">Tools & Tech</h3>
-                <p
-                  class="text-xs md:text-sm font-mono text-gray-800 leading-relaxed"
+                <h3 class="section-eyebrow mb-1">Tools &amp; Tech</h3>
+                <span
+                  class="block text-xs font-mono text-gray-700 leading-relaxed"
                 >
                   HTML5 / H5P / Bootstrap<br />
-                  Adobe Suite / <br />
+                  Adobe Suite<br />
                   Screen Reader Testing (NVDA/JAWS)
-                </p>
+                </span>
               </div>
               <div>
                 <h3 class="section-eyebrow mb-1">Timeline</h3>
-                <p class="text-sm md:text-base font-bold text-black">
+                <span class="block text-sm md:text-base font-medium text-black">
                   1 Month 2026
-                </p>
+                </span>
               </div>
             </div>
           </div>
@@ -256,22 +257,17 @@
 
         <!-- Discovery & Research Phase -->
         <section
-          class="space-y-8 border-t border-gray-200 pt-16"
+          class="space-y-8 section-block"
           aria-labelledby="discovery-heading"
         >
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 items-start">
             <!-- Left Column: SME & Student Insights -->
             <div class="space-y-4">
-              <h2
-                id="discovery-heading"
-                class="text-xl md:text-2xl font-bold tracking-tight text-black"
-              >
-                Discovery
+              <p class="section-eyebrow mb-0">Discovery</p>
+              <h2 id="discovery-heading" class="section-title">
+                SME Interviews &amp; Student Experience Audit
               </h2>
-              <h3 class="text-lg md:text-xl font-bold text-black">
-                SME Interviews & Student Experience Audit
-              </h3>
-              <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+              <p class="text-gray-700 leading-relaxed">
                 Collaborated in ongoing sprint cycles with the Lead Course
                 Subject Matter Expert (SME) to diagnose student engagement
                 barriers across online modules:
@@ -282,15 +278,15 @@
                 <!-- Item 1 -->
                 <details class="group border-b border-gray-200 pb-4">
                   <summary
-                    class="flex justify-between items-center cursor-pointer list-none select-none py-2"
+                    class="flex justify-between items-center cursor-pointer list-none select-none py-2 focus-ring-accent"
                   >
-                    <h4
-                      class="text-base md:text-lg font-bold text-black group-hover:text-gray-600 transition-colors"
+                    <h3
+                      class="text-base md:text-lg text-black group-hover:text-[#0038cc] transition-colors"
                     >
                       Passive Pre-Assessments
-                    </h4>
+                    </h3>
                     <span
-                      class="text-gray-400 transition-transform duration-200 group-open:rotate-180"
+                      class="text-gray-500 transition-transform duration-200 group-open:rotate-180"
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -308,9 +304,7 @@
                       </svg>
                     </span>
                   </summary>
-                  <p
-                    class="text-base md:text-lg text-gray-700 mt-2 leading-relaxed"
-                  >
+                  <p class="text-gray-700 mt-2 leading-relaxed">
                     Legacy diagnostics relied on text-heavy quizzes that failed
                     to inspire active curiosity or demonstrate practical course
                     value.
@@ -320,15 +314,15 @@
                 <!-- Item 2 -->
                 <details class="group border-b border-gray-200 pb-4">
                   <summary
-                    class="flex justify-between items-center cursor-pointer list-none select-none py-2"
+                    class="flex justify-between items-center cursor-pointer list-none select-none py-2 focus-ring-accent"
                   >
-                    <h4
-                      class="text-base md:text-lg font-bold text-black group-hover:text-gray-600 transition-colors"
+                    <h3
+                      class="text-base md:text-lg text-black group-hover:text-[#0038cc] transition-colors"
                     >
                       Static Visual Barriers
-                    </h4>
+                    </h3>
                     <span
-                      class="text-gray-400 transition-transform duration-200 group-open:rotate-180"
+                      class="text-gray-500 transition-transform duration-200 group-open:rotate-180"
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -346,9 +340,7 @@
                       </svg>
                     </span>
                   </summary>
-                  <p
-                    class="text-base md:text-lg text-gray-700 mt-2 leading-relaxed"
-                  >
+                  <p class="text-gray-700 mt-2 leading-relaxed">
                     Complex interdisciplinary concepts were presented as flat
                     graphics rather than interactive, manipulatable models.
                   </p>
@@ -357,15 +349,15 @@
                 <!-- Item 3 -->
                 <details class="group border-b border-gray-200 pb-4">
                   <summary
-                    class="flex justify-between items-center cursor-pointer list-none select-none py-2"
+                    class="flex justify-between items-center cursor-pointer list-none select-none py-2 focus-ring-accent"
                   >
-                    <h4
-                      class="text-base md:text-lg font-bold text-black group-hover:text-gray-600 transition-colors"
+                    <h3
+                      class="text-base md:text-lg text-black group-hover:text-[#0038cc] transition-colors"
                     >
                       Asynchronous Friction
-                    </h4>
+                    </h3>
                     <span
-                      class="text-gray-400 transition-transform duration-200 group-open:rotate-180"
+                      class="text-gray-500 transition-transform duration-200 group-open:rotate-180"
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -383,9 +375,7 @@
                       </svg>
                     </span>
                   </summary>
-                  <p
-                    class="text-base md:text-lg text-gray-700 mt-2 leading-relaxed"
-                  >
+                  <p class="text-gray-700 mt-2 leading-relaxed">
                     Students lacked clear, self-paced progress indicators to
                     guide independent navigation through multi-step assignments.
                   </p>
@@ -394,15 +384,15 @@
                 <!-- Item 4 -->
                 <details class="group border-b border-gray-200 pb-4">
                   <summary
-                    class="flex justify-between items-center cursor-pointer list-none select-none py-2"
+                    class="flex justify-between items-center cursor-pointer list-none select-none py-2 focus-ring-accent"
                   >
-                    <h4
-                      class="text-base md:text-lg font-bold text-black group-hover:text-gray-600 transition-colors"
+                    <h3
+                      class="text-base md:text-lg text-black group-hover:text-[#0038cc] transition-colors"
                     >
                       Disconnected Workflows
-                    </h4>
+                    </h3>
                     <span
-                      class="text-gray-400 transition-transform duration-200 group-open:rotate-180"
+                      class="text-gray-500 transition-transform duration-200 group-open:rotate-180"
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -420,9 +410,7 @@
                       </svg>
                     </span>
                   </summary>
-                  <p
-                    class="text-base md:text-lg text-gray-700 mt-2 leading-relaxed"
-                  >
+                  <p class="text-gray-700 mt-2 leading-relaxed">
                     Course activities felt isolated, missing an overarching
                     narrative that connected individual artistic majors to
                     cross-functional industry teamwork.
@@ -433,12 +421,12 @@
 
             <!-- Right Column: Findings & Strategic Direction -->
             <div
-              class="md:col-span-2 bg-gray-50 border border-gray-200 p-8 space-y-6"
+              class="md:col-span-2 bg-gray-50 border border-gray-200 p-6 md:p-8 space-y-6"
             >
               <div>
-                <h3 class="section-eyebrow mb-2">Core Finding</h3>
+                <h3 class="section-eyebrow mb-3">Core Finding</h3>
                 <blockquote
-                  class="text-base md:text-lg font-serif italic text-gray-800 border-l-2 border-black pl-4 py-1"
+                  class="text-base md:text-lg italic text-[#141413] outcome-border-accent pl-4 py-1 leading-relaxed"
                 >
                   "The Interdisciplinary Studies Department was not fully
                   realizing student engagement or course learning outcomes due
@@ -447,11 +435,11 @@
                 </blockquote>
               </div>
 
-              <div class="pt-4 border-t border-gray-200 space-y-3">
-                <h4 class="text-lg md:text-xl font-bold text-black">
+              <div class="pt-5 border-t border-gray-200 space-y-3">
+                <h4 class="text-lg md:text-xl text-black">
                   Strategic Opportunity
                 </h4>
-                <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   To build genuine interdisciplinary mindsets, course content
                   needed to evolve from passive reading to active, self-guided
                   exploration. The SME's primary goal was to establish an
@@ -466,17 +454,14 @@
 
         <!-- Core Problem & Transformation Grid -->
         <section
-          class="space-y-8 border-t border-gray-200 pt-16"
+          class="space-y-8 section-block"
           aria-labelledby="transformation-heading"
         >
-          <div class="max-w-3xl">
-            <h2
-              id="transformation-heading"
-              class="text-xl md:text-2xl font-bold tracking-tight mb-3 text-black"
-            >
-              Core Problem & Transformation
+          <div class="max-w-3xl space-y-2">
+            <h2 id="transformation-heading" class="section-title">
+              Core Problem &amp; Transformation
             </h2>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+            <p class="text-gray-700 leading-relaxed">
               Transitioning students from passive, siloed learning to active,
               cross-functional practice that builds real-world professional
               muscle memory.
@@ -490,7 +475,7 @@
                 src="Images/ZaraTransformation@5x.png"
                 alt="Vector diagram illustrating Zara's transformation from a single-discipline artist to a multi-layered interdisciplinary professional."
                 aria-describedby="zara-transformation-desc"
-                class="mx-auto block max-w-xl h-auto"
+                class="mx-auto block w-full max-w-xl h-auto"
               />
 
               <figcaption id="zara-transformation-desc" class="sr-only">
@@ -510,13 +495,11 @@
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             <!-- Problem Card -->
             <div
-              class="border border-gray-200 p-6 space-y-3 bg-gray-50 flex flex-col justify-between"
+              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between"
             >
               <div>
-                <h3 class="font-bold text-lg md:text-xl text-black mb-2">
-                  The Problem
-                </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <h3 class="text-lg md:text-xl text-black mb-2">The Problem</h3>
+                <p class="text-gray-700 leading-relaxed">
                   Art and design students often develop skills in a
                   vacuum—focusing solely on their specialized major (e.g.,
                   fashion or graphic design). Legacy course materials
@@ -525,9 +508,9 @@
                   accessibility standards.
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
+              <div class="pt-3 border-t border-gray-200">
                 <span class="section-eyebrow mb-0 block">Core Barrier</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Siloed Mindsets + Passive Media</span
                 >
               </div>
@@ -535,13 +518,11 @@
 
             <!-- Solution Card -->
             <div
-              class="border border-gray-200 p-6 space-y-3 bg-gray-50 flex flex-col justify-between"
+              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between"
             >
               <div>
-                <h3 class="font-bold text-lg md:text-xl text-black mb-2">
-                  The Solution
-                </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <h3 class="text-lg md:text-xl text-black mb-2">The Solution</h3>
+                <p class="text-gray-700 leading-relaxed">
                   An interactive, gamified content framework paired with
                   embedded Module Reflection Planners. This approach empowers
                   students to step into multi-faceted roles—collaborating across
@@ -549,9 +530,9 @@
                   real-world project simulations.
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
+              <div class="pt-3 border-t border-gray-200">
                 <span class="section-eyebrow mb-0 block">Strategic Focus</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Gamified Active Learning</span
                 >
               </div>
@@ -559,13 +540,11 @@
 
             <!-- Result Card -->
             <div
-              class="border border-gray-200 p-6 space-y-3 bg-gray-50 flex flex-col justify-between"
+              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between"
             >
               <div>
-                <h3 class="font-bold text-lg md:text-xl text-black mb-2">
-                  The Result
-                </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <h3 class="text-lg md:text-xl text-black mb-2">The Result</h3>
+                <p class="text-gray-700 leading-relaxed">
                   A responsive, scaffolded component system utilizing semantic
                   HTML5 and custom ARIA landmarks. This delivered a seamless,
                   100% WCAG-compliant LMS integration that increased student
@@ -573,9 +552,9 @@
                   simultaneously improving student independence.
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
+              <div class="pt-3 border-t border-gray-200">
                 <span class="section-eyebrow mb-0 block">Outcome</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Accessible LMS Architecture</span
                 >
               </div>
@@ -585,26 +564,23 @@
 
         <!-- Component Architecture & Technical Execution Section -->
         <section
-          class="space-y-8 border-t border-gray-200 pt-16"
+          class="space-y-8 section-block"
           aria-labelledby="visuals-heading"
         >
-          <div class="max-w-3xl">
-            <h2
-              id="visuals-heading"
-              class="text-xl md:text-2xl font-bold tracking-tight mb-2 text-black"
-            >
-              Component Architecture & Technical Execution
+          <div class="max-w-3xl space-y-2">
+            <h2 id="visuals-heading" class="section-title">
+              Component Architecture &amp; Technical Execution
             </h2>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+            <p class="text-gray-700 leading-relaxed">
               <strong>Try it out!</strong> This inline widget is fully
               interactive. Test keyboard navigation by expanding the sections
               (<kbd
-                class="px-1.5 py-0.5 bg-gray-200 text-gray-800 rounded text-xs font-mono"
+                class="px-1.5 py-0.5 bg-gray-50 border border-[#141413] text-[#141413] text-xs font-mono"
                 >Tab</kbd
               >
               /
               <kbd
-                class="px-1.5 py-0.5 bg-gray-200 text-gray-800 rounded text-xs font-mono"
+                class="px-1.5 py-0.5 bg-gray-50 border border-[#141413] text-[#141413] text-xs font-mono"
                 >Space</kbd
               >) inside the canvas below. Shifting layouts and multi-tab context
               switching are eliminated through a unified, WCAG-compliant LMS
@@ -613,31 +589,20 @@
           </div>
 
           <!-- Window-Style Header Bar -->
-          <div
-            class="border border-gray-200 rounded-sm overflow-hidden bg-white"
-          >
+          <div class="border border-[#141413] overflow-hidden bg-white">
             <!-- Dark Header Bar -->
             <div
-              class="bg-black text-white px-4 py-2.5 flex justify-between items-center text-xs md:text-sm font-mono"
+              class="bg-[#141413] text-white px-4 py-2.5 flex justify-between items-center text-xs font-mono uppercase tracking-wider"
             >
-              <div class="flex items-center space-x-2">
-                <span
-                  class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"
-                ></span>
-                <span
-                  class="font-bold tracking-wider uppercase text-xs md:text-sm"
-                  >Live Interactive Component Embed</span
-                >
-              </div>
-              <span class="text-gray-400 text-xs">LMS Canvas Viewport</span>
+              <span class="font-semibold">Live Component Embed</span>
+              <span class="text-gray-300">LMS Canvas Viewport</span>
             </div>
+
             <!-- Unified Component & Code Card -->
-            <div
-              class="border border-gray-200 bg-gray-50 p-6 md:p-8 space-y-6 rounded-sm"
-            >
+            <div class="bg-gray-50 p-6 md:p-8 space-y-6">
               <!-- Live LMS Component Viewport -->
               <div
-                class="bg-white border border-gray-200 p-6 md:p-8 rounded-sm shadow-inner space-y-6"
+                class="bg-white border border-gray-200 p-6 md:p-8 space-y-6"
               >
                 <!-- Screen Reader Live Status Region -->
                 <div
@@ -655,17 +620,17 @@
                     <span class="card-tag">
                       IS2000 Module 1 Reflection Planner
                     </span>
-                    <p class="text-xs md:text-sm text-gray-500 mt-1">
+                    <span class="block text-xs md:text-sm text-gray-500 mt-1.5">
                       Organize your thinking before writing your final
                       reflection.
-                    </p>
+                    </span>
                   </div>
 
                   <div class="flex items-center space-x-3 no-print">
                     <button
                       type="button"
                       onclick="exportPDF()"
-                      class="btn-primary text-xs md:text-sm focus-ring-accent"
+                      class="btn-primary text-xs px-4 py-2 focus-ring-accent"
                     >
                       Export PDF
                     </button>
@@ -673,7 +638,7 @@
                     <button
                       type="button"
                       onclick="resetPlanner()"
-                      class="border border-gray-300 text-gray-700 bg-white px-4 py-2 text-xs md:text-sm font-mono hover:bg-gray-100 transition-colors rounded-sm focus-ring-accent"
+                      class="border border-[#141413] text-[#141413] bg-white px-4 py-2 text-xs font-mono uppercase tracking-wider hover:bg-[#0038cc] hover:border-[#0038cc] hover:text-white transition-colors focus-ring-accent"
                     >
                       Reset
                     </button>
@@ -681,31 +646,26 @@
                 </header>
 
                 <!-- Main Title & Instructions -->
-                <section class="space-y-2">
-                  <h1
-                    class="text-xl md:text-2xl font-bold tracking-tight text-black"
-                  >
+                <div class="space-y-2">
+                  <h3 class="text-xl md:text-2xl tracking-tight text-black">
                     Build Your Reflection Outline
-                  </h1>
-                  <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                  </h3>
+                  <p class="text-gray-700 leading-relaxed">
                     Expand each section, organize your ideas, collect evidence,
                     and generate an exportable reflection outline that supports
                     your final written submission.
                   </p>
-                </section>
+                </div>
 
                 <!-- Assignment Context Panel -->
                 <section
-                  class="bg-gray-50 border border-gray-200 p-5 space-y-2 rounded-sm"
+                  class="bg-gray-50 border border-gray-200 p-5 space-y-2"
                   aria-labelledby="context-heading"
                 >
-                  <h2
-                    id="context-heading"
-                    class="text-sm md:text-base font-bold text-black font-mono"
-                  >
+                  <h4 id="context-heading" class="text-sm md:text-base text-black">
                     Assignment Context
-                  </h2>
-                  <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                  </h4>
+                  <p class="text-gray-700 leading-relaxed">
                     In your previous studies, you explored the internal
                     "mindset" of interdisciplinary inquiry. In IS 2000, we shift
                     from how you think to how you act as a professional. This
@@ -713,7 +673,7 @@
                     focused on in your introductory course and decide if you
                     want to continue in that territory or pivot to a new social
                     landscape that aligns with your current career goals in Art
-                    & Design.
+                    &amp; Design.
                   </p>
                 </section>
 
@@ -721,10 +681,10 @@
                 <div class="space-y-4">
                   <!-- PART 1 -->
                   <details
-                    class="border border-gray-200 bg-gray-50 rounded-sm group focus-within:border-black focus-within:ring-1 focus-within:ring-black"
+                    class="border border-gray-200 bg-gray-50 group focus-within:border-[#141413]"
                   >
                     <summary
-                      class="flex justify-between items-center p-4 cursor-pointer select-none font-mono text-sm md:text-base font-bold text-black group-open:border-b group-open:border-gray-200 focus:outline-none"
+                      class="flex justify-between items-center p-4 cursor-pointer select-none font-mono text-sm md:text-base font-semibold text-black group-open:border-b group-open:border-gray-200 focus-ring-accent"
                     >
                       <div>
                         <span
@@ -734,15 +694,13 @@
                         <span>The Retrospective</span>
                       </div>
                       <span
-                        class="text-xs text-gray-400 group-open:rotate-180 transition-transform"
+                        class="text-xs text-gray-500 group-open:rotate-180 transition-transform"
                         aria-hidden="true"
                         >&#9660;</span
                       >
                     </summary>
 
-                    <div
-                      class="p-5 space-y-4 bg-white text-xs md:text-sm text-gray-600 leading-relaxed"
-                    >
+                    <div class="p-5 space-y-4 bg-white text-gray-700">
                       <p>
                         <strong class="text-black">The Reflection:</strong>
                         Summarize the complex problem you focused on in IS 1000.
@@ -766,7 +724,7 @@
                         >
                         <textarea
                           id="part1-input"
-                          class="w-full h-28 p-3 border border-gray-200 bg-gray-50 text-xs md:text-sm font-sans text-black focus:bg-white focus:outline-none focus:border-black rounded-sm"
+                          class="w-full h-28 p-3 border border-gray-200 bg-gray-50 text-sm text-black focus:bg-white focus:outline-none focus:border-[#0038cc]"
                           placeholder="Use this space to write a draft..."
                         ></textarea>
                       </div>
@@ -775,10 +733,10 @@
 
                   <!-- PART 2 -->
                   <details
-                    class="border border-gray-200 bg-gray-50 rounded-sm group focus-within:border-black focus-within:ring-1 focus-within:ring-black"
+                    class="border border-gray-200 bg-gray-50 group focus-within:border-[#141413]"
                   >
                     <summary
-                      class="flex justify-between items-center p-4 cursor-pointer select-none font-mono text-sm md:text-base font-bold text-black group-open:border-b group-open:border-gray-200 focus:outline-none"
+                      class="flex justify-between items-center p-4 cursor-pointer select-none font-mono text-sm md:text-base font-semibold text-black group-open:border-b group-open:border-gray-200 focus-ring-accent"
                     >
                       <div>
                         <span
@@ -788,15 +746,13 @@
                         <span>Defining the "Professional Collision"</span>
                       </div>
                       <span
-                        class="text-xs text-gray-400 group-open:rotate-180 transition-transform"
+                        class="text-xs text-gray-500 group-open:rotate-180 transition-transform"
                         aria-hidden="true"
                         >&#9660;</span
                       >
                     </summary>
 
-                    <div
-                      class="p-5 space-y-4 bg-white text-xs md:text-sm text-gray-600 leading-relaxed"
-                    >
+                    <div class="p-5 space-y-4 bg-white text-gray-700">
                       <p>
                         Identify the specific area of the Social World where
                         your professional work intersects with a broader system.
@@ -829,7 +785,7 @@
                         >
                         <textarea
                           id="part2-input"
-                          class="w-full h-28 p-3 border border-gray-200 bg-gray-50 text-xs md:text-sm font-sans text-black focus:bg-white focus:outline-none focus:border-black rounded-sm"
+                          class="w-full h-28 p-3 border border-gray-200 bg-gray-50 text-sm text-black focus:bg-white focus:outline-none focus:border-[#0038cc]"
                           placeholder="Use this space to write a draft..."
                         ></textarea>
                       </div>
@@ -838,10 +794,10 @@
 
                   <!-- PART 3 -->
                   <details
-                    class="border border-gray-200 bg-gray-50 rounded-sm group focus-within:border-black focus-within:ring-1 focus-within:ring-black"
+                    class="border border-gray-200 bg-gray-50 group focus-within:border-[#141413]"
                   >
                     <summary
-                      class="flex justify-between items-center p-4 cursor-pointer select-none font-mono text-sm md:text-base font-bold text-black group-open:border-b group-open:border-gray-200 focus:outline-none"
+                      class="flex justify-between items-center p-4 cursor-pointer select-none font-mono text-sm md:text-base font-semibold text-black group-open:border-b group-open:border-gray-200 focus-ring-accent"
                     >
                       <div>
                         <span
@@ -851,22 +807,20 @@
                         <span>The Impact Formula</span>
                       </div>
                       <span
-                        class="text-xs text-gray-400 group-open:rotate-180 transition-transform"
+                        class="text-xs text-gray-500 group-open:rotate-180 transition-transform"
                         aria-hidden="true"
                         >&#9660;</span
                       >
                     </summary>
 
-                    <div
-                      class="p-5 space-y-4 bg-white text-xs md:text-sm text-gray-600 leading-relaxed"
-                    >
+                    <div class="p-5 space-y-4 bg-white text-gray-700">
                       <p>
                         Develop a driving inquiry for your work this term using
                         this simple formula:
                       </p>
 
                       <blockquote
-                        class="italic text-gray-800 border-l-2 border-black pl-3 py-1 bg-gray-50"
+                        class="italic text-[#141413] outcome-border-accent pl-3 py-1 bg-gray-50"
                       >
                         "How does my work as a [Your Discipline] impact
                         [Specific Social Group] when it comes to [Ethical/Social
@@ -879,7 +833,7 @@
                         >
                         <textarea
                           id="part3-input"
-                          class="w-full h-24 p-3 border border-gray-200 bg-gray-50 text-xs md:text-sm font-sans text-black focus:bg-white focus:outline-none focus:border-black rounded-sm"
+                          class="w-full h-24 p-3 border border-gray-200 bg-gray-50 text-sm text-black focus:bg-white focus:outline-none focus:border-[#0038cc]"
                           placeholder="Use this space to write a draft..."
                         ></textarea>
                       </div>
@@ -888,10 +842,10 @@
 
                   <!-- PART 4 -->
                   <details
-                    class="border border-gray-200 bg-gray-50 rounded-sm group focus-within:border-black focus-within:ring-1 focus-within:ring-black"
+                    class="border border-gray-200 bg-gray-50 group focus-within:border-[#141413]"
                   >
                     <summary
-                      class="flex justify-between items-center p-4 cursor-pointer select-none font-mono text-sm md:text-base font-bold text-black group-open:border-b group-open:border-gray-200 focus:outline-none"
+                      class="flex justify-between items-center p-4 cursor-pointer select-none font-mono text-sm md:text-base font-semibold text-black group-open:border-b group-open:border-gray-200 focus-ring-accent"
                     >
                       <div>
                         <span
@@ -904,15 +858,13 @@
                         >
                       </div>
                       <span
-                        class="text-xs text-gray-400 group-open:rotate-180 transition-transform"
+                        class="text-xs text-gray-500 group-open:rotate-180 transition-transform"
                         aria-hidden="true"
                         >&#9660;</span
                       >
                     </summary>
 
-                    <div
-                      class="p-5 space-y-4 bg-white text-xs md:text-sm text-gray-600 leading-relaxed"
-                    >
+                    <div class="p-5 space-y-4 bg-white text-gray-700">
                       <p>
                         Create a 2-page "Brief" (using a tool like Canva, Adobe,
                         or a professional document layout) that represents your
@@ -934,7 +886,7 @@
                         >
                         <textarea
                           id="part4-page1-input"
-                          class="w-full h-24 p-3 border border-gray-200 bg-gray-50 text-xs md:text-sm font-sans text-black focus:bg-white focus:outline-none focus:border-black rounded-sm"
+                          class="w-full h-24 p-3 border border-gray-200 bg-gray-50 text-sm text-black focus:bg-white focus:outline-none focus:border-[#0038cc]"
                           placeholder="Draft page 1 here..."
                         ></textarea>
                       </div>
@@ -945,8 +897,8 @@
                         >
                         Using Newell’s (2007) decision-making framework,
                         identify 3 other professional "experts" from outside of
-                        Art & Design (e.g., a sociologist, a city planner, an
-                        ecologist) that you would need to collaborate with to
+                        Art &amp; Design (e.g., a sociologist, a city planner,
+                        an ecologist) that you would need to collaborate with to
                         address this problem.
                       </p>
 
@@ -956,7 +908,7 @@
                         >
                         <textarea
                           id="part4-page2-input"
-                          class="w-full h-24 p-3 border border-gray-200 bg-gray-50 text-xs md:text-sm font-sans text-black focus:bg-white focus:outline-none focus:border-black rounded-sm"
+                          class="w-full h-24 p-3 border border-gray-200 bg-gray-50 text-sm text-black focus:bg-white focus:outline-none focus:border-[#0038cc]"
                           placeholder="Draft page 2 here..."
                         ></textarea>
                       </div>
@@ -966,22 +918,19 @@
 
                 <!-- BIBLIOGRAPHY PANEL -->
                 <section
-                  class="border border-gray-200 bg-gray-50 p-5 space-y-3 rounded-sm"
+                  class="border border-gray-200 bg-gray-50 p-5 space-y-3"
                   aria-labelledby="bib-heading"
                 >
-                  <h2
-                    id="bib-heading"
-                    class="text-sm md:text-base font-bold text-black font-mono"
-                  >
+                  <h4 id="bib-heading" class="text-sm md:text-base text-black">
                     Bibliography / Citations
-                  </h2>
+                  </h4>
                   <div class="space-y-1">
                     <label for="bib-input" class="sr-only"
                       >Bibliography Entries</label
                     >
                     <textarea
                       id="bib-input"
-                      class="w-full h-24 p-3 border border-gray-200 bg-white text-xs md:text-sm font-sans text-black focus:outline-none focus:border-black rounded-sm"
+                      class="w-full h-24 p-3 border border-gray-200 bg-white text-sm text-black focus:outline-none focus:border-[#0038cc]"
                       placeholder="Add citations, chapter references, or bibliography entries here..."
                     ></textarea>
                   </div>
@@ -1031,16 +980,16 @@
               <!-- 2. Integrated Scrollable Code Snippet Block -->
               <div class="space-y-2">
                 <div
-                  class="flex justify-between items-center text-xs md:text-sm font-mono text-gray-500"
+                  class="flex justify-between items-center text-xs font-mono text-gray-500 uppercase tracking-wider"
                 >
-                  <span class="font-bold text-black"
+                  <span class="font-semibold text-[#141413]"
                     >Accessible HTML Markup</span
                   >
                   <span>Scroll code to inspect &darr;</span>
                 </div>
 
                 <div
-                  class="bg-black text-emerald-200 p-4 md:p-5 rounded-sm font-mono text-xs md:text-sm leading-relaxed overflow-y-auto max-h-[220px]"
+                  class="bg-[#141413] text-[#e8eefc] p-4 md:p-5 font-mono text-xs md:text-sm leading-relaxed overflow-y-auto max-h-[220px]"
                 >
                   <pre><code>&lt;!-- Screen Reader Live Status Region --&gt;
 &lt;div id="status-announcer" class="sr-only" aria-live="polite" role="status"&gt;&lt;/div&gt;
@@ -1144,7 +1093,7 @@
 
               <!-- Card Footer Metadata -->
               <div
-                class="flex flex-wrap justify-between items-center text-xs md:text-sm font-mono text-gray-500 pt-4 border-t border-gray-200"
+                class="flex flex-wrap justify-between items-center gap-2 text-xs font-mono text-gray-500 uppercase tracking-wider pt-4 border-t border-gray-200"
               >
                 <span>Viewport: Responsive</span>
                 <span>CLS: 0.00 Perfect Layout Shifts</span>
@@ -1156,27 +1105,20 @@
 
         <!-- Systems Thinking & Scalability -->
         <section
-          class="space-y-8 border-t border-gray-200 pt-16"
+          class="space-y-8 section-block"
           aria-labelledby="systems-heading"
         >
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 items-start">
             <!-- Left Column: Strategy & Scalability -->
-            <div>
-              <h2
-                id="systems-heading"
-                class="text-xl md:text-2xl font-bold tracking-tight mb-4 text-black"
-              >
-                Systems Thinking & Scalability
-              </h2>
-              <h3 class="text-lg md:text-xl font-bold text-black mb-2">
+            <div class="space-y-4">
+              <p class="section-eyebrow mb-0">Systems Thinking</p>
+              <h2 id="systems-heading" class="section-title">
                 Built for Reusability
-              </h3>
-              <p
-                class="text-base md:text-lg text-gray-700 leading-relaxed mb-6"
-              >
+              </h2>
+              <p class="text-gray-700 leading-relaxed">
                 Short-term projects require long-term adaptability. Rather than
                 creating isolated, disposable widgets, I engineered standardized
-                graphic & component libraries that scale across the entire
+                graphic &amp; component libraries that scale across the entire
                 6-course suite, including graphic building blocks, interactive
                 content templates for recurring content structures like Module
                 Reflection Planners, Flip-cards etc.
@@ -1187,25 +1129,16 @@
                   >Key System Deliverables</span
                 >
                 <div class="flex flex-wrap gap-2">
-                  <span
-                    class="text-xs font-mono text-black bg-gray-100 border border-gray-200 px-2.5 py-1 rounded-sm"
-                    >Updateable Course Maps</span
-                  >
-                  <span
-                    class="text-xs font-mono text-black bg-gray-100 border border-gray-200 px-2.5 py-1 rounded-sm"
-                    >Reusable Templates</span
-                  >
-                  <span
-                    class="text-xs font-mono text-black bg-gray-100 border border-gray-200 px-2.5 py-1 rounded-sm"
-                    >Improved Storytelling</span
-                  >
+                  <span class="card-tag">Updateable Course Maps</span>
+                  <span class="card-tag">Reusable Templates</span>
+                  <span class="card-tag">Improved Storytelling</span>
                 </div>
               </div>
             </div>
 
             <!-- Right Column: Component Architecture Image & Refined Value Metric -->
             <div
-              class="md:col-span-2 bg-gray-50 border border-gray-200 p-8 space-y-6"
+              class="md:col-span-2 bg-gray-50 border border-gray-200 p-6 md:p-8 space-y-6"
             >
               <figure class="space-y-3">
                 <img
@@ -1229,18 +1162,19 @@
               </figure>
 
               <!-- Integrated Value Metric -->
-              <div class="pt-6 border-t border-gray-200 space-y-1">
-                <span class="section-eyebrow mb-0 block"
-                  >Production Efficiency</span
-                >
-                <p class="text-base md:text-lg text-gray-800 leading-relaxed">
-                  Modular component reuse drove a
-                  <strong
-                    class="text-black font-bold text-lg md:text-xl font-mono"
-                    >40%</strong
+              <div class="pt-5 border-t border-gray-200">
+                <div class="outcome-border-accent pl-4 space-y-1">
+                  <span class="section-eyebrow mb-0 block"
+                    >Production Efficiency</span
                   >
-                  reduction in overall course deployment timelines.
-                </p>
+                  <p class="text-[#141413] leading-relaxed">
+                    Modular component reuse drove a
+                    <strong class="text-accent font-mono text-lg md:text-xl"
+                      >40%</strong
+                    >
+                    reduction in overall course deployment timelines.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -1248,17 +1182,14 @@
 
         <!-- Inclusive Design & Accessibility Standard Section -->
         <section
-          class="space-y-8 border-t border-gray-200 pt-16"
+          class="space-y-8 section-block"
           aria-labelledby="a11y-heading"
         >
-          <div class="max-w-3xl">
-            <h2
-              id="a11y-heading"
-              class="text-xl md:text-2xl font-bold tracking-tight mb-3 text-black"
-            >
-              Inclusive Design & Accessibility Standard
+          <div class="max-w-3xl space-y-2">
+            <h2 id="a11y-heading" class="section-title">
+              Inclusive Design &amp; Accessibility Standard
             </h2>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+            <p class="text-gray-700 leading-relaxed">
               Ensuring equitable access through rigorous Web Content
               Accessibility Guidelines (WCAG 2.1 AA) integration and screen
               reader verification.
@@ -1268,46 +1199,49 @@
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             <!-- Card 1: Screen Reader -->
             <div
-              class="border border-gray-200 p-6 space-y-3 bg-gray-50 flex flex-col justify-between rounded-sm"
+              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between"
             >
               <div>
-                <h3 class="font-bold text-lg md:text-xl text-black mb-2">
+                <h3 class="text-lg md:text-xl text-black mb-2">
                   Screen Reader Verification
                 </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   Engineered dynamic components with
-                  <code class="font-mono text-black">role="region"</code> and
-                  <code class="font-mono text-black">aria-live="polite"</code>
+                  <code class="font-mono text-xs text-black">role="region"</code>
+                  and
+                  <code class="font-mono text-xs text-black"
+                    >aria-live="polite"</code
+                  >
                   attributes to announce state transitions without interrupting
                   user focus.
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Methodology</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
-                  >ARIA Live & Screen Reader QA</span
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Methodology</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
+                  >ARIA Live &amp; Screen Reader QA</span
                 >
               </div>
             </div>
 
             <!-- Card 2: Contextual Descriptors -->
             <div
-              class="border border-gray-200 p-6 space-y-3 bg-gray-50 flex flex-col justify-between rounded-sm"
+              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between"
             >
               <div>
-                <h3 class="font-bold text-lg md:text-xl text-black mb-2">
+                <h3 class="text-lg md:text-xl text-black mb-2">
                   Contextual Image Descriptors
                 </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   Crafted descriptive, curriculum aligned alt-text structures
                   for complex educational graphics by replacing generic
                   filenames with meaningful descriptions that convey real
                   learning content.
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Methodology</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Methodology</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Standardized Alt-Text Attributes</span
                 >
               </div>
@@ -1315,32 +1249,32 @@
 
             <!-- Card 3: Keyboard Nav -->
             <div
-              class="border border-gray-200 p-6 space-y-3 bg-gray-50 flex flex-col justify-between rounded-sm"
+              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between"
             >
               <div>
-                <h3 class="font-bold text-lg md:text-xl text-black mb-2">
-                  Keyboard Navigation & Focus
+                <h3 class="text-lg md:text-xl text-black mb-2">
+                  Keyboard Navigation &amp; Focus
                 </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   Guaranteed complete keyboard accessibility with high-contrast
                   focus rings, logical tab sequencing, and explicit key handling
                   (<kbd
-                    class="px-1.5 py-0.5 bg-gray-200 text-gray-800 rounded text-xs font-mono"
+                    class="px-1.5 py-0.5 bg-white border border-[#141413] text-[#141413] text-xs font-mono"
                     >Tab</kbd
                   >,
                   <kbd
-                    class="px-1.5 py-0.5 bg-gray-200 text-gray-800 rounded text-xs font-mono"
+                    class="px-1.5 py-0.5 bg-white border border-[#141413] text-[#141413] text-xs font-mono"
                     >Space</kbd
                   >,
                   <kbd
-                    class="px-1.5 py-0.5 bg-gray-200 text-gray-800 rounded text-xs font-mono"
+                    class="px-1.5 py-0.5 bg-white border border-[#141413] text-[#141413] text-xs font-mono"
                     >Enter</kbd
                   >).
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Methodology</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Methodology</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Focus Control</span
                 >
               </div>
@@ -1350,17 +1284,14 @@
 
         <!-- Journey through the IS Course Suite Section -->
         <section
-          class="space-y-8 border-t border-gray-200 pt-16"
+          class="space-y-8 section-block"
           aria-labelledby="journey-heading"
         >
-          <div class="max-w-3xl">
-            <h2
-              id="journey-heading"
-              class="text-xl md:text-2xl font-bold tracking-tight text-black mb-3"
-            >
+          <div class="max-w-3xl space-y-2">
+            <h2 id="journey-heading" class="section-title">
               Journey through the IS Course Suite
             </h2>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+            <p class="text-gray-700 leading-relaxed">
               Mapping the 6-course developmental arc to ensure interactive
               content and student support components scale consistently. As
               student mindsets evolve and content knowledge deepen, so does
@@ -1375,34 +1306,34 @@
           >
             <!-- Step 1: IS1000 -->
             <li
-              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4 rounded-sm relative"
+              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4"
             >
               <div>
                 <div class="flex items-center justify-between mb-3">
                   <div class="flex items-center space-x-2">
                     <span
-                      class="w-3.5 h-3.5 inline-block rounded-sm shrink-0"
+                      class="w-3.5 h-3.5 inline-block shrink-0"
                       style="background-color: #5fdada"
                       aria-hidden="true"
                     ></span>
                     <span
-                      class="font-mono text-xs md:text-sm font-bold text-black uppercase tracking-wider"
+                      class="font-mono text-xs md:text-sm font-semibold text-black uppercase tracking-wider"
                       >IS1000</span
                     >
                   </div>
                 </div>
-                <h3 class="text-lg md:text-xl font-bold text-black mb-2">
-                  Foundation & Collaboration
+                <h3 class="text-lg md:text-xl text-black mb-2">
+                  Foundation &amp; Collaboration
                 </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   Shift mindset from thinking strictly about a single
                   specialization to engaging in collaborative interdisciplinary
                   work.
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Mindset Shift</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Mindset Shift</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Specialization &rarr; Collaboration</span
                 >
               </div>
@@ -1410,33 +1341,33 @@
 
             <!-- Step 2: IS2000 -->
             <li
-              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4 rounded-sm relative"
+              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4"
             >
               <div>
                 <div class="flex items-center justify-between mb-3">
                   <div class="flex items-center space-x-2">
                     <span
-                      class="w-3.5 h-3.5 inline-block rounded-sm shrink-0"
+                      class="w-3.5 h-3.5 inline-block shrink-0"
                       style="background-color: #5fb9da"
                       aria-hidden="true"
                     ></span>
                     <span
-                      class="font-mono text-xs md:text-sm font-bold text-black uppercase tracking-wider"
+                      class="font-mono text-xs md:text-sm font-semibold text-black uppercase tracking-wider"
                       >IS2000</span
                     >
                   </div>
                 </div>
-                <h3 class="text-lg md:text-xl font-bold text-black mb-2">
+                <h3 class="text-lg md:text-xl text-black mb-2">
                   Real-World Application
                 </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   Explore practical application beyond academic theory:
                   <em>"What would this look like outside of my classroom?"</em>
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Mindset Shift</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Mindset Shift</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Theory &rarr; Real-World Context</span
                 >
               </div>
@@ -1444,33 +1375,33 @@
 
             <!-- Step 3: IS3000 -->
             <li
-              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4 rounded-sm relative"
+              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4"
             >
               <div>
                 <div class="flex items-center justify-between mb-3">
                   <div class="flex items-center space-x-2">
                     <span
-                      class="w-3.5 h-3.5 inline-block rounded-sm shrink-0"
+                      class="w-3.5 h-3.5 inline-block shrink-0"
                       style="background-color: #529ee0"
                       aria-hidden="true"
                     ></span>
                     <span
-                      class="font-mono text-xs md:text-sm font-bold text-black uppercase tracking-wider"
+                      class="font-mono text-xs md:text-sm font-semibold text-black uppercase tracking-wider"
                       >IS3000</span
                     >
                   </div>
                 </div>
-                <h3 class="text-lg md:text-xl font-bold text-black mb-2">
+                <h3 class="text-lg md:text-xl text-black mb-2">
                   Problem-Centered Research
                 </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   To do real work we must solve a problem—formulating actionable
                   research questions and methodology.
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Mindset Shift</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Mindset Shift</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Observation &rarr; Active Research</span
                 >
               </div>
@@ -1478,26 +1409,26 @@
 
             <!-- Step 4: IS3010 -->
             <li
-              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4 rounded-sm relative"
+              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4"
             >
               <div>
                 <div class="flex items-center justify-between mb-3">
                   <div class="flex items-center space-x-2">
                     <span
-                      class="w-3.5 h-3.5 inline-block rounded-sm shrink-0"
+                      class="w-3.5 h-3.5 inline-block shrink-0"
                       style="background-color: #566fe2"
                       aria-hidden="true"
                     ></span>
                     <span
-                      class="font-mono text-xs md:text-sm font-bold text-black uppercase tracking-wider"
+                      class="font-mono text-xs md:text-sm font-semibold text-black uppercase tracking-wider"
                       >IS3010</span
                     >
                   </div>
                 </div>
-                <h3 class="text-lg md:text-xl font-bold text-black mb-2">
+                <h3 class="text-lg md:text-xl text-black mb-2">
                   Fieldwork Execution
                 </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   Transitioning from proposal to active field study:
                   <em
                     >"I completed my research proposal, now what does my
@@ -1505,9 +1436,9 @@
                   >
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Mindset Shift</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Mindset Shift</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Proposal &rarr; Fieldwork Execution</span
                 >
               </div>
@@ -1515,26 +1446,26 @@
 
             <!-- Step 5: IS4000 -->
             <li
-              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4 rounded-sm relative"
+              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4"
             >
               <div>
                 <div class="flex items-center justify-between mb-3">
                   <div class="flex items-center space-x-2">
                     <span
-                      class="w-3.5 h-3.5 inline-block rounded-sm shrink-0"
+                      class="w-3.5 h-3.5 inline-block shrink-0"
                       style="background-color: #566fe2"
                       aria-hidden="true"
                     ></span>
                     <span
-                      class="font-mono text-xs md:text-sm font-bold text-black uppercase tracking-wider"
+                      class="font-mono text-xs md:text-sm font-semibold text-black uppercase tracking-wider"
                       >IS4000</span
                     >
                   </div>
                 </div>
-                <h3 class="text-lg md:text-xl font-bold text-black mb-2">
+                <h3 class="text-lg md:text-xl text-black mb-2">
                   Intervention Design
                 </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   Synthesizing field data into tangible solutions:
                   <em
                     >"Now what am I going to do with this info? I’m going to
@@ -1542,9 +1473,9 @@
                   >
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Mindset Shift</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Mindset Shift</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Data &rarr; Actionable Intervention</span
                 >
               </div>
@@ -1552,34 +1483,36 @@
 
             <!-- Step 6: IS4010 -->
             <li
-              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4 rounded-sm relative"
+              class="bg-gray-50 border border-gray-200 p-6 flex flex-col justify-between space-y-4"
             >
               <div>
                 <div class="flex items-center justify-between mb-3">
                   <div class="flex items-center space-x-2">
                     <span
-                      class="w-3.5 h-3.5 inline-block rounded-sm border border-gray-300 shrink-0"
+                      class="w-3.5 h-3.5 inline-block border border-[#141413] shrink-0"
                       style="background-color: #ffffff"
                       aria-hidden="true"
                     ></span>
                     <span
-                      class="font-mono text-xs md:text-sm font-bold text-black uppercase tracking-wider"
+                      class="font-mono text-xs md:text-sm font-semibold text-black uppercase tracking-wider"
                       >IS4010</span
                     >
                   </div>
-                  <span class="card-tag" aria-hidden="true">CAPSTONE</span>
+                  <span class="card-tag card-tag-accent" aria-hidden="true"
+                    >CAPSTONE</span
+                  >
                 </div>
-                <h3 class="text-lg md:text-xl font-bold text-black mb-2">
+                <h3 class="text-lg md:text-xl text-black mb-2">
                   Professional Presentation
                 </h3>
-                <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <p class="text-gray-700 leading-relaxed">
                   Evolving into a full interdisciplinary professional,
                   presenting validated solutions and findings to the world.
                 </p>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Mindset Shift</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Mindset Shift</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Student &rarr; Interdisciplinary Professional</span
                 >
               </div>
@@ -1589,26 +1522,24 @@
 
         <!-- Interactive Components Bridge Banner -->
         <section
-          class="space-y-6 border-t border-gray-200 pt-16"
+          class="section-block"
           aria-labelledby="lab-bridge-heading"
         >
           <div
-            class="bg-gray-50 border border-gray-200 p-8 md:p-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 rounded-sm"
+            class="bg-white border border-[#141413] p-6 md:p-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6"
           >
-            <div class="space-y-2 max-w-xl">
+            <div class="space-y-3 max-w-xl">
               <div class="flex items-center space-x-2">
-                <span class="card-tag">Interactive Sandbox</span>
-                <span class="text-xs md:text-sm font-mono text-gray-400"
-                  >lab.html</span
-                >
+                <span class="card-tag card-tag-accent">Interactive Sandbox</span>
+                <span class="text-xs font-mono text-gray-500">lab.html</span>
               </div>
               <h2
                 id="lab-bridge-heading"
-                class="text-xl md:text-2xl font-bold tracking-tight text-black"
+                class="text-xl md:text-2xl tracking-tight text-black"
               >
                 Explore Standalone Components in the Lab
               </h2>
-              <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+              <p class="text-gray-700 leading-relaxed">
                 Want to test isolated builds of the
                 <strong>Interdisciplinary Blender Widget</strong> or the
                 <strong>Accessible Toggle Switch</strong>? Interact with
@@ -1622,24 +1553,21 @@
               class="btn-primary focus-ring-accent inline-flex items-center space-x-2 shrink-0"
             >
               <span>View Component Lab</span>
-              <span>&rarr;</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </section>
 
         <!-- Project Strengths & Execution -->
         <section
-          class="space-y-8 border-t border-gray-200 pt-16"
+          class="space-y-8 section-block"
           aria-labelledby="execution-heading"
         >
-          <div class="max-w-3xl">
-            <h2
-              id="execution-heading"
-              class="text-xl md:text-2xl font-bold tracking-tight mb-3 text-black"
-            >
-              Project Strengths & Execution
+          <div class="max-w-3xl space-y-2">
+            <h2 id="execution-heading" class="section-title">
+              Project Strengths &amp; Execution
             </h2>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+            <p class="text-gray-700 leading-relaxed">
               Combining cross-functional teamwork with streamlined technical
               workflows to deliver reliable, high-impact course assets.
             </p>
@@ -1649,70 +1577,74 @@
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             <!-- Column 1: Collaboration -->
             <div
-              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between rounded-sm"
+              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between"
             >
               <div>
-                <h3 class="font-bold text-lg md:text-xl text-black mb-3">
+                <h3 class="text-lg md:text-xl text-black mb-3">
                   Cross-Functional Collaboration
                 </h3>
                 <ul
-                  class="text-sm md:text-base text-gray-600 space-y-2.5 leading-relaxed"
+                  class="text-sm md:text-base text-gray-700 space-y-2.5 leading-relaxed"
                 >
                   <li>
-                    <strong>Faculty & LXD Alignment:</strong> Co-designed
-                    component specs with SMEs and LXDs, reducing revision
-                    cycles.
+                    <strong class="text-black"
+                      >Faculty &amp; LXD Alignment:</strong
+                    >
+                    Co-designed component specs with SMEs and LXDs, reducing
+                    revision cycles.
                   </li>
                   <li>
-                    <strong>Responsive LMS QA:</strong> Audited multi-device
-                    viewports across mobile, tablet, and desktop LMS
-                    environments to guarantee zero layout shifts (CLS).
+                    <strong class="text-black">Responsive LMS QA:</strong>
+                    Audited multi-device viewports across mobile, tablet, and
+                    desktop LMS environments to guarantee zero layout shifts
+                    (CLS).
                   </li>
                   <li>
-                    <strong>Accessibility Auditing:</strong> Conducted hands-on
-                    screen reader and keyboard-nav QA testing to verify full
-                    WCAG 2.1 AA compliance.
+                    <strong class="text-black">Accessibility Auditing:</strong>
+                    Conducted hands-on screen reader and keyboard-nav QA testing
+                    to verify full WCAG 2.1 AA compliance.
                   </li>
                 </ul>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Core Value</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
-                  >Team Alignment & Rigorous QA</span
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Core Value</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
+                  >Team Alignment &amp; Rigorous QA</span
                 >
               </div>
             </div>
 
             <!-- Column 2: Execution Strengths -->
             <div
-              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between rounded-sm"
+              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between"
             >
               <div>
-                <h3 class="font-bold text-lg md:text-xl text-black mb-3">
+                <h3 class="text-lg md:text-xl text-black mb-3">
                   Project Execution Strengths
                 </h3>
                 <ul
-                  class="text-sm md:text-base text-gray-600 space-y-2.5 leading-relaxed"
+                  class="text-sm md:text-base text-gray-700 space-y-2.5 leading-relaxed"
                 >
                   <li>
-                    <strong>Rapid Deployment:</strong> Cut asset build timelines
-                    by ~40% through modular template structures.
+                    <strong class="text-black">Rapid Deployment:</strong> Cut
+                    asset build timelines by ~40% through modular template
+                    structures.
                   </li>
                   <li>
-                    <strong>Frictionless UX:</strong> Eliminated multi-tab
-                    context switching by embedding interactive scaffolds
-                    directly within the course canvas.
+                    <strong class="text-black">Frictionless UX:</strong>
+                    Eliminated multi-tab context switching by embedding
+                    interactive scaffolds directly within the course canvas.
                   </li>
                   <li>
-                    <strong>LMS Compatibility:</strong> Developed clean,
-                    dependency-conscious HTML5/CSS code compatible with
-                    enterprise LMS wrappers.
+                    <strong class="text-black">LMS Compatibility:</strong>
+                    Developed clean, dependency-conscious HTML5/CSS code
+                    compatible with enterprise LMS wrappers.
                   </li>
                 </ul>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Core Value</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Core Value</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Scalable Frontend Systems</span
                 >
               </div>
@@ -1720,35 +1652,37 @@
 
             <!-- Column 3: Course & Student Impact -->
             <div
-              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between rounded-sm"
+              class="border border-gray-200 p-6 space-y-4 bg-gray-50 flex flex-col justify-between"
             >
               <div>
-                <h3 class="font-bold text-lg md:text-xl text-black mb-3">
-                  Course & Student Impact
+                <h3 class="text-lg md:text-xl text-black mb-3">
+                  Course &amp; Student Impact
                 </h3>
                 <ul
-                  class="text-sm md:text-base text-gray-600 space-y-2.5 leading-relaxed"
+                  class="text-sm md:text-base text-gray-700 space-y-2.5 leading-relaxed"
                 >
                   <li>
-                    <strong>Active Engagement:</strong> Replaced static text and
-                    stock graphics with interactive virtual manipulatives,
-                    driving engagement and higher completion rates.
+                    <strong class="text-black">Active Engagement:</strong>
+                    Replaced static text and stock graphics with interactive
+                    virtual manipulatives, driving engagement and higher
+                    completion rates.
                   </li>
                   <li>
-                    <strong>Self-Paced Independence:</strong> Enabled
-                    asynchronous student progression through scaffolded support
-                    structures, reducing the need for direct instructor support.
+                    <strong class="text-black">Self-Paced Independence:</strong>
+                    Enabled asynchronous student progression through scaffolded
+                    support structures, reducing the need for direct instructor
+                    support.
                   </li>
                   <li>
-                    <strong>Reusable Asset Library:</strong> Delivered a modular
-                    framework that can be easily reused across future course
-                    iterations without custom code.
+                    <strong class="text-black">Reusable Asset Library:</strong>
+                    Delivered a modular framework that can be easily reused
+                    across future course iterations without custom code.
                   </li>
                 </ul>
               </div>
-              <div class="pt-3 border-t border-gray-200/60">
-                <span class="section-eyebrow mb-1 block">Core Value</span>
-                <span class="text-xs md:text-sm font-medium text-gray-800"
+              <div class="pt-3 border-t border-gray-200">
+                <span class="section-eyebrow mb-0 block">Core Value</span>
+                <span class="text-xs md:text-sm font-medium text-[#141413]"
                   >Measurable Educational Outcomes</span
                 >
               </div>
@@ -1757,33 +1691,23 @@
         </section>
 
         <!-- Final CTA Contact Banner -->
-        <section
-          class="space-y-6 border-t border-gray-200 pt-16 pb-12"
-          aria-labelledby="cta-heading"
-        >
+        <section aria-labelledby="cta-heading">
           <div
-            class="bg-gray-50 border border-gray-200 p-8 md:p-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 rounded-sm"
+            class="cta-banner flex flex-col md:flex-row justify-between items-start md:items-center gap-6"
           >
-            <div class="space-y-3 max-w-xl">
-              <div class="flex items-center space-x-2">
-                <span
-                  class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shrink-0"
-                ></span>
-                <span class="section-eyebrow mb-0"
-                  >Available for short-term projects</span
-                >
-              </div>
+            <div class="space-y-2.5 max-w-xl">
+              <p class="section-eyebrow mb-0">
+                Available for short-term projects
+              </p>
               <h2
                 id="cta-heading"
-                class="text-xl md:text-2xl font-bold tracking-tight text-black"
+                class="text-xl md:text-2xl tracking-tight text-black"
               >
                 Need a
-                <span class="italic font-serif font-normal text-gray-700"
-                  >scalable component system</span
-                >
+                <span class="heading-underline">scalable component system</span>
                 built?
               </h2>
-              <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+              <p class="text-gray-700 leading-relaxed">
                 Whether you need to modernize an entire course suite or build
                 custom, WCAG-compliant web components from scratch, let’s
                 collaborate to turn static content into engaging, interactive
