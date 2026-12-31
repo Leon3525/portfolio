@@ -644,7 +644,7 @@
                     >
                       <img
                         id="qualImg"
-                        src="Images/M3_W1_A5@10x.png"
+                        src="images/M3_W1_A5@10x.png"
                         alt="Qualitative data analysis framework illustration"
                         class="w-full h-full object-contain transition-opacity duration-200"
                       />
@@ -667,7 +667,7 @@
                     >
                       <img
                         id="quantImg"
-                        src="Images/M3_W1_A6@10x.png"
+                        src="images/M3_W1_A6@10x.png"
                         alt="Quantitative data analysis framework illustration"
                         class="w-full h-full object-contain transition-opacity duration-200"
                       />
@@ -1032,14 +1032,14 @@
       const qualText = document.getElementById("qualText");
       const quantText = document.getElementById("quantText");
 
-      const toggleImages = {
+      const toggleimages = {
         qualitative: {
-          active: "Images/M3_W1_A3@10x.png",
-          inactive: "Images/M3_W1_A4@10x.png",
+          active: "images/M3_W1_A3@10x.png",
+          inactive: "images/M3_W1_A4@10x.png",
         },
         quantitative: {
-          active: "Images/M3_W1_A1@10x.png",
-          inactive: "Images/M3_W1_A2@10x.png",
+          active: "images/M3_W1_A1@10x.png",
+          inactive: "images/M3_W1_A2@10x.png",
         },
       };
 
@@ -1071,8 +1071,8 @@
             "opacity-50",
           );
 
-          qualImg.src = toggleImages.qualitative.active;
-          quantImg.src = toggleImages.quantitative.inactive;
+          qualImg.src = toggleimages.qualitative.active;
+          quantImg.src = toggleimages.quantitative.inactive;
 
           qualText.classList.remove("hidden");
         } else if (type === "quantitative") {
@@ -1098,8 +1098,8 @@
             "opacity-50",
           );
 
-          quantImg.src = toggleImages.quantitative.active;
-          qualImg.src = toggleImages.qualitative.inactive;
+          quantImg.src = toggleimages.quantitative.active;
+          qualImg.src = toggleimages.qualitative.inactive;
 
           quantText.classList.remove("hidden");
         }
