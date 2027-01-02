@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LH monogram">
+  <rect x="2" y="2" width="60" height="60" fill="#0038cc" stroke="#141413" stroke-width="4" />
+  <text
+    x="32"
+    y="42"
+    text-anchor="middle"
+    font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="30"
+    font-weight="700"
+    letter-spacing="-1"
+    fill="#ffffff"
+  >LH</text>
+</svg>

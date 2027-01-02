@@ -4,12 +4,16 @@ class MainNav extends HTMLElement {
       <header class="bg-white pt-4 mb-8 md:mb-12 relative">
   <div class="max-w-[1200px] mx-auto px-4 md:px-8">
     <div class="flex justify-between items-center min-h-[32px] pb-4 border-b border-[#141413]">
-      <!-- Brand Logo / Name -->
+      <!-- Brand Logo Monogram -->
       <a
         href="index.html"
-        class="font-mono text-xs font-semibold uppercase tracking-wider text-[#141413] hover:text-[#0038cc] focus-ring-accent transition-colors"
+        aria-label="Leon Hayes — Home"
+        class="inline-flex items-center focus-ring-accent group"
       >
-        Leon Hayes
+        <span
+          aria-hidden="true"
+          class="inline-flex items-center justify-center w-8 h-8 bg-[#0038cc] border-2 border-[#141413] font-mono text-sm font-bold leading-none tracking-tight text-white group-hover:bg-[#141413] transition-colors"
+        >LH</span>
       </a>
 
       <!-- Desktop Navigation Links -->
